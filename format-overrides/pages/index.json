@@ -1,0 +1,22 @@
+{
+  "overrides": {
+    "29b1fe": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "home.hero.body",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/index.tsx",
+        "sourceKind": "content-key",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-10-09T13:17:54.321Z"
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,22 @@
+{
+  "overrides": {
+    "f98e6a": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "2.25rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "technology.hero.headline",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/technology.tsx",
+        "sourceKind": "content-key",
+        "tagName": "h1"
+      },
+      "updatedAt": "2026-10-09T13:29:59.885Z"
+    }
+  },
+  "version": 1
+}

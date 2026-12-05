@@ -1,0 +1,28 @@
+{
+  "CHECKPOINTS": [
+    {
+      "num": "01",
+      "label": "Design",
+      "detail": "Zones, speaker layout and system architecture are drawn up for the building.",
+      "id": "LhmQYJNLA49kO8VVt3ntj"
+    },
+    {
+      "num": "02",
+      "label": "Verify",
+      "detail": "Merlaud checks the design against the standards the site must meet.",
+      "id": "Ka_bPRfZ2ZUy-YVBG-S0T"
+    },
+    {
+      "num": "03",
+      "label": "Vet",
+      "detail": "Equipment and site readiness are vetted before work begins.",
+      "id": "Sf1oQZwIvExQqC3HJs4Qj"
+    },
+    {
+      "num": "04",
+      "label": "Install",
+      "detail": "Certified Merlaud personnel carry out the installation, so what is built on site matches the approved design.",
+      "id": "VmfYQG5Fy9yIpHCr6b79n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "overrides": {
+    "a6b8cb": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1.25rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": null,
+        "contentKeyTemplate": null,
+        "expressionHash": "sha256:3d7762f3ba350673da1469c3e329e26b1f1c57e07da68dc04a2b45e92c636880",
+        "file": "src/components/blog/BlogCard.tsx",
+        "sourceKind": "bound-expression",
+        "tagName": "h3"
+      },
+      "updatedAt": "2026-09-18T10:47:01.856Z"
+    }
+  },
+  "version": 1
+}

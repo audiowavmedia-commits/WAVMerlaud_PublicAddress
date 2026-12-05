@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "Merlaud since 1923, WAVMerlaud since 2003 — The Company Behind WAVMerlaud",
+    "description": "Loudspeaker and amplifier engineering since 1923, IP audio software since 2003. Deployed at Changi Terminal 3, SNCF, RATP and Indonesia's national rail network."
+  },
+  "hero": {
+    "eyebrow": "The Company",
+    "headline": "Hardware since 1923. Software since 2010. One platform since 2025.",
+    "body": "Merlaud has been building loudspeakers and amplifiers in France since 1923 — for SNCF, for RATP, and for 12,000 speaker positions at Changi Terminal 3. WAV has been building IP audio software and hardware since 2010. WAVMerlaud is what happens when the two stop being separate purchases."
+  },
+  "experience": {
+    "stat": "103",
+    "unit": " years",
+    "label": "Combined engineering experience",
+    "context": "WAVMerlaud brings over 20 years of IP network and software expertise, tracing its roots to 2003. Merlaud brings more than 100 years of audio hardware engineering heritage, founded in 1923. That depth of combined experience is unmatched in the IP PA market — and it is deployed, not claimed."
+  },
+  "partners": [
+    {
+      "id": "wavhub",
+      "name": "WAV — IP audio software since 2010",
+      "accentColor": "primary",
+      "founded": "Traces its roots to 2003",
+      "tagline": "The Audio OS layer",
+      "description": "WAVMerlaud was founded to solve a problem that legacy PA manufacturers could not: managing thousands of audio endpoints across complex IP networks with the reliability demanded by life-safety applications. WAVMerlaud is the operating system layer of every system — handling zone logic, priority routing, continuous endpoint monitoring, failover, and integration with third-party systems through open APIs.",
+      "strengths": [
+        {
+          "id": "wh1",
+          "title": "Continuous endpoint monitoring",
+          "body": "WAVMerlaud reports the wiring status, connection health, and signal integrity of every speaker — continuously. Silent failures are detected before they become compliance failures."
+        },
+        {
+          "id": "wh2",
+          "title": "Open API platform",
+          "body": "REST and WebSocket APIs enable integration with any BMS, fire panel, or control system."
+        },
+        {
+          "id": "wh3",
+          "title": "Centralised management",
+          "body": "A single WAVMerlaud instance manages thousands of zones across multiple sites."
+        },
+        {
+          "id": "wh4",
+          "title": "Sub-10ms latency",
+          "body": "IP multicast delivery achieves latency unattainable by legacy matrix-switched systems."
+        }
+      ]
+    },
+    {
+      "id": "merlaud",
+      "name": "Merlaud — audio hardware since 1923",
+      "accentColor": "accent",
+      "founded": "Founded 1923",
+      "tagline": "A century of audio hardware mastery",
+      "description": "Merlaud has been engineering professional audio equipment since 1923 — long before digital audio existed. That century of hardware expertise is embedded in every amplifier, loudspeaker, and endpoint device in the WAVMerlaud ecosystem. Merlaud hardware has operated continuously in the harshest environments — from the Paris Metro to Singapore Changi Airport — with the thermal management, build quality, and redundancy that life-safety applications demand.",
+      "strengths": [
+        {
+          "id": "ml1",
+          "title": "100+ years of heritage",
+          "body": "Audio engineering expertise accumulated across a century of professional installations worldwide."
+        },
+        {
+          "id": "ml2",
+          "title": "EN54-certified hardware",
+          "body": "Every amplifier and loudspeaker is independently certified to EN 54-16 and EN 54-24."
+        },
+        {
+          "id": "ml3",
+          "title": "PoE+ endpoint design",
+          "body": "IP endpoints with local DSP and failsafe relay — no separate power infrastructure required."
+        },
+        {
+          "id": "ml4",
+          "title": "Legacy bridge technology",
+          "body": "Merlaud bridge devices integrate existing 100V line infrastructure into the IP network."
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl1",
+      "year": "1923",
+      "event": "Merlaud france founded",
+      "detail": "Merlaud was founded by François Merlaud, founded the business alongside a partner under the name Etablissements Merlaud et Poitrat."
+    },
+    {
+      "id": "tl1b",
+      "year": "1947–1955",
+      "event": "SNCF & RATP — France's national rail and Paris Metro",
+      "detail": "Merlaud France supplied professional Public Address systems to SNCF (French National Railways) and RATP (Paris Metro) during France's post-war modernisation. These deployments established Merlaud's reputation for mission-critical voice communication in large-scale transport infrastructure."
+    },
+    {
+      "id": "tl2",
+      "year": "2003",
+      "event": "WAV started working on Public Address Systems",
+      "detail": "Started with Analog Audio Amplifier and Speakers for QSR Industry"
+    },
+    {
+      "id": "tl2a",
+      "year": "2008",
+      "event": "Singapore Changi Airport Terminal 3",
+      "detail": "Merlaud supplied approximately 12,000 100V ceiling loudspeakers and amplifiers for the terminal-wide BGM and paging system at Singapore Changi Airport Terminal 3 — one of the world's busiest airports. This deployment remains one of the largest single-site PA installations in the region."
+    },
+    {
+      "id": "tl2b",
+      "year": "2009",
+      "event": "Merlaud Tech Nanchang established",
+      "detail": "Michael Jiang established Nanchang Huayin Co., Ltd. in Nanchang, China — later renamed Merlaud Tech Nanchang Co., Ltd., a subsidiary of MERLAUD s.a.s (France) — forming the manufacturing backbone of the WAVMerlaud hardware line."
+    },
+    {
+      "id": "tl3",
+      "year": "2010",
+      "event": "How it Started",
+      "detail": "Carlos Hinolan and Michael Jiang crossed paths and shared a vision for transforming in-store music. Together, they developed the first WAV embedded in-store music player, laying the technological foundation for what would eventually become WAVMerlaud."
+    },
+    {
+      "id": "tl3a",
+      "year": "2013",
+      "event": "WAVFlow — IP in-store music player",
+      "detail": "Carlos Hinolan and Michael Jiang released WAVFlow, an IP-based in-store music player that bridged consumer music streaming and professional-grade public address infrastructure."
+    },
+    {
+      "id": "tl3b",
+      "year": "2014",
+      "event": "Merlaud transfers manufacturing to Nanchang",
+      "detail": "Merlaud France transfers its manufacturing facility to Michael Jiang's facility in Nanchang, China — deepening the partnership and establishing the manufacturing infrastructure for the WAVMerlaud product line."
+    },
+    {
+      "id": "tl3c",
+      "year": "2019",
+      "event": "WAVMerlaud in-house software development team",
+      "detail": "WAVMerlaud established its in-house software development team, accelerating the platform's evolution toward the sophisticated network management software at the core of WAVMerlaud."
+    },
+    {
+      "id": "tl4",
+      "year": "2016",
+      "event": "EN54 certification",
+      "detail": "Merlaud achieves EN 54-16 and EN 54-24 certification for its full amplifier range — independently audited and documented."
+    },
+    {
+      "id": "tl4b",
+      "year": "2018",
+      "event": "Merlaud IP products released",
+      "detail": "Michael Jiang develops and releases the first generation of Merlaud IP Products — transforming Merlaud from an analogue amplifier manufacturer into a full IP audio hardware brand."
+    },
+    {
+      "id": "tl4c",
+      "year": "2018",
+      "event": "First IP PA deployment — PT Kereta Api Indonesia",
+      "detail": "Carlos Hinolan and Michael Jiang install the first Merlaud IP Public Address system at PT Kereta Api Indonesia (KAI), Indonesia's national railway operator — the first real-world validation of the IP PA platform in a large-scale, mission-critical rail environment."
+    },
+    {
+      "id": "tl5",
+      "year": "2025",
+      "event": "WAVMerlaud launch",
+      "detail": "WAVMerlaud is established, combining WAVMerlaud's software platform and Merlaud's hardware engineering under one unified Audio OS."
+    }
+  ],
+  "values": [
+    {
+      "id": "val-1",
+      "number": "01",
+      "title": "Engineering first",
+      "body": "We do not sell audio systems. We engineer audio infrastructure. The difference is in what happens after commissioning — when a speaker fails at 2am, when a fire officer asks for a fault log, when a new zone needs to be added without a site visit."
+    },
+    {
+      "id": "val-2",
+      "number": "02",
+      "title": "Supervision is not optional",
+      "body": "A PA system that cannot tell you which speakers are working is not a PA system — it is a liability. Every WAVMerlaud deployment supervises every endpoint continuously. That is not a feature. It is the minimum standard."
+    },
+    {
+      "id": "val-3",
+      "number": "03",
+      "title": "One system, not many",
+      "body": "The industry default is a separate system for music, a separate system for paging, and a separate system for fire voice. We think that is the wrong answer. One network, one control plane, one audit trail."
+    },
+    {
+      "id": "val-4",
+      "number": "04",
+      "title": "Compliance is documented, not assumed",
+      "body": "EN54-16 certification is independently audited. Our engineers produce zone plans, commissioning records, and fault logs that satisfy a fire officer, a building inspector, and an insurance assessor — not just a project manager."
+    },
+    {
+      "id": "val-5",
+      "number": "05",
+      "title": "Audio should work without management",
+      "body": "A building's speakers are an asset, not a fire-code obligation. We build systems that carry music, information, and emergency voice on the same wire — because the only thing worse than an underperforming audio estate is one that needs constant manual attention."
+    }
+  ],
+  "cta": {
+    "headline": "Ready to work with us?",
+    "body": "Whether you're specifying a new installation or upgrading legacy infrastructure, our engineers will assess your site and design the right solution.",
+    "primary": "Book a site assessment",
+    "secondary": "View our technology"
+  }
+}

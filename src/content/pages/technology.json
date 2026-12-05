@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "title": "IP-Native, Supervised, and Built to Be Specified — WAVMerlaud Technology",
+    "description": "WAVMerlaud supervises every speaker line continuously. EN54-16 certified voice alarm, sub-10ms latency, 10,000+ zone management, and open API integration across standard Ethernet."
+  },
+  "hero": {
+    "eyebrow": "The Platform",
+    "headline": "IP-native, supervised, and built to be specified.",
+    "body": "WAVMerlaud is not a PA system with a management interface bolted on. It is an operating system for audio — one that knows the wiring status, connection health, and signal integrity of every speaker in your estate, continuously, and tells you before a zone goes silent."
+  },
+  "architecture": {
+    "eyebrow": "System Architecture",
+    "headline": "Three layers. One unified platform.",
+    "body": "The WAVMerlaud architecture separates concerns cleanly across three integrated layers — management, distribution, and output — each engineered to operate independently and fail gracefully.",
+    "layers": [
+      {
+        "id": "layer-1",
+        "number": "01",
+        "name": "Management Layer",
+        "subtitle": "WAVMerlaud — The Audio OS",
+        "description": "WAVMerlaud is the intelligence layer. It monitors every endpoint continuously, routes priority announcements, manages zone logic, and provides a full audit trail — all from a browser-based interface with no client install required.",
+        "specs": [
+          {
+            "id": "spec-1-1",
+            "label": "Interface",
+            "value": "Browser-based, no client install"
+          },
+          {
+            "id": "spec-1-2",
+            "label": "Protocol",
+            "value": "REST API + WebSocket"
+          },
+          {
+            "id": "spec-1-3",
+            "label": "Redundancy",
+            "value": "Active-active failover"
+          },
+          {
+            "id": "spec-1-4",
+            "label": "Audit",
+            "value": "Full event log with timestamps"
+          }
+        ]
+      },
+      {
+        "id": "layer-2",
+        "number": "02",
+        "name": "Distribution Layer",
+        "subtitle": "IP Network Transport",
+        "description": "Audio is transported as IP multicast across standard Ethernet infrastructure — no proprietary cabling, no dedicated audio networks. Your existing IT infrastructure carries the signal.",
+        "specs": [
+          {
+            "id": "spec-2-1",
+            "label": "Transport",
+            "value": "IP Multicast (IGMP)"
+          },
+          {
+            "id": "spec-2-2",
+            "label": "Latency",
+            "value": "<10ms end-to-end"
+          },
+          {
+            "id": "spec-2-3",
+            "label": "Infrastructure",
+            "value": "Standard Ethernet / PoE"
+          },
+          {
+            "id": "spec-2-4",
+            "label": "QoS",
+            "value": "DSCP / 802.1p tagging"
+          }
+        ]
+      },
+      {
+        "id": "layer-3",
+        "number": "03",
+        "name": "Output Layer",
+        "subtitle": "Merlaud Hardware Endpoints",
+        "description": "Merlaud engineers the physical endpoints — IP PA amplifiers, zone controllers, and loudspeaker systems certified to EN54-24. Each endpoint reports its own health status back to WAVMerlaud continuously.",
+        "specs": [
+          {
+            "id": "spec-3-1",
+            "label": "Endpoints",
+            "value": "IP Amplifiers + Zone Controllers"
+          },
+          {
+            "id": "spec-3-2",
+            "label": "Failsafe",
+            "value": "Local autonomous operation"
+          },
+          {
+            "id": "spec-3-3",
+            "label": "Power",
+            "value": "PoE+ / Local PSU"
+          },
+          {
+            "id": "spec-3-4",
+            "label": "Monitoring",
+            "value": "Continuous self-diagnostics"
+          }
+        ]
+      }
+    ]
+  },
+  "supervision": {
+    "eyebrow": "Line Supervision",
+    "headline": "Every line. Every endpoint. Continuously.",
+    "body": "Conventional EN54 end-of-line monitoring confirms a loop is intact. It cannot tell you which speaker failed, or where in the loop the fault is. WAVMerlaud supervises each loudspeaker circuit continuously and in service — classifying faults, locating them to the zone, and reporting them to the dashboard before a test broadcast, and before a fire officer asks.",
+    "contrast": "The difference is not a feature. It is a different model of what a PA system is for.",
+    "faultTypes": [
+      {
+        "id": "ft-1",
+        "code": "OPEN",
+        "label": "Open circuit",
+        "description": "Speaker wire broken or disconnected. Located to the zone and circuit."
+      },
+      {
+        "id": "ft-2",
+        "code": "SHORT",
+        "label": "Short circuit",
+        "description": "Wiring fault causing a dead zone. Detected before the next test broadcast."
+      },
+      {
+        "id": "ft-3",
+        "code": "IMP-DEV",
+        "label": "Impedance deviation",
+        "description": "Speaker degrading — impedance outside tolerance. Reported before audible failure."
+      },
+      {
+        "id": "ft-4",
+        "code": "OFFLINE",
+        "label": "Endpoint unreachable",
+        "description": "IP endpoint not responding. Logged with timestamp and zone reference."
+      }
+    ],
+    "comparisonRows": [
+      {
+        "id": "cr-1",
+        "feature": "Fault detection method",
+        "conventional": "End-of-line resistor",
+        "wavmerlaud": "Continuous electrical supervision"
+      },
+      {
+        "id": "cr-2",
+        "feature": "Fault location",
+        "conventional": "Loop level only",
+        "wavmerlaud": "Zone and circuit level"
+      },
+      {
+        "id": "cr-3",
+        "feature": "Fault types reported",
+        "conventional": "Open circuit only",
+        "wavmerlaud": "Open, short, impedance, offline"
+      },
+      {
+        "id": "cr-4",
+        "feature": "When fault is detected",
+        "conventional": "At next test broadcast",
+        "wavmerlaud": "Continuously, in service"
+      },
+      {
+        "id": "cr-5",
+        "feature": "Reporting",
+        "conventional": "Panel indicator lamp",
+        "wavmerlaud": "Dashboard, SNMP, API, email"
+      }
+    ]
+  },
+  "compliance": {
+    "eyebrow": "Standards & Compliance",
+    "headline": "Certified. Not claimed.",
+    "body": "EN54 certification is independently audited and documented. Every amplifier, every loudspeaker, and the WAVMerlaud management platform carry their own certification — not a system-level claim that dissolves when a component is substituted.",
+    "standards": [
+      {
+        "id": "std-1",
+        "code": "EN 54-16",
+        "title": "Voice Alarm Control & Indicating Equipment",
+        "description": "WAVMerlaud is certified to EN 54-16 for Voice Alarm Control and Indicating Equipment. This covers fault monitoring, priority override, mandatory announcement routing, and the control logic required for compliant emergency voice systems. Certification documentation is available on request."
+      },
+      {
+        "id": "std-2",
+        "code": "EN 54-24",
+        "title": "Loudspeakers for Voice Alarm Systems",
+        "description": "Merlaud loudspeaker endpoints are independently certified to EN 54-24. Certification is per-product, not a system-level claim — each loudspeaker model carries its own test report covering intelligibility, SPL, and coverage angle."
+      },
+      {
+        "id": "std-3",
+        "code": "BS 5839-8",
+        "title": "Voice Alarm Systems for Buildings",
+        "description": "System design and installation follows BS 5839-8 guidance for voice alarm systems, including zoning strategy, coverage calculations, and commissioning requirements. Our engineers produce BS 5839-8 compliant zone plans as part of the site assessment process."
+      },
+      {
+        "id": "std-4",
+        "code": "IEC 60849",
+        "title": "Sound Systems for Emergency Purposes",
+        "description": "The IEC 60849 standard governs sound systems for emergency purposes internationally. WAVMerlaud system design is delivered to meet IEC 60849 requirements for intelligibility, sound pressure levels, and supervision in markets where IEC standards apply."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "By the numbers",
+    "headline": "Specifications that hold up in a tender document.",
+    "items": [
+      {
+        "id": "tc-1",
+        "title": "Zone Scalability",
+        "value": "10,000+",
+        "unit": "Zones",
+        "description": "A single WAVMerlaud deployment manages from a 10-zone building to a national estate of 10,000+ zones without architectural redesign."
+      },
+      {
+        "id": "tc-2",
+        "title": "Audio Latency",
+        "value": "<10",
+        "unit": "ms",
+        "description": "End-to-end audio latency under 10 milliseconds across the IP network, ensuring synchronised announcements across all zones simultaneously."
+      },
+      {
+        "id": "tc-3",
+        "title": "Failover Time",
+        "value": "<1",
+        "unit": "sec",
+        "description": "Automatic path failover in under one second. Dual-path redundancy ensures the system switches to a backup route before any announcement is audibly interrupted."
+      },
+      {
+        "id": "tc-4",
+        "title": "Audio Channels",
+        "value": "256",
+        "unit": "Simultaneous",
+        "description": "Up to 256 simultaneous independent audio channels, enabling complex multi-zone, multi-source broadcast scenarios across large estates."
+      }
+    ]
+  },
+  "integration": {
+    "eyebrow": "System Integration",
+    "headline": "Works with every system in your building.",
+    "body": "WAVMerlaud is engineered to sit at the centre of your building's technology ecosystem — not in isolation. Your existing fire alarm and detection systems, security infrastructure and IoT sensors plug directly into the WAVMerlaud IP ecosystem, turning their signals into data-driven public address, security and safety responses across every zone. The WAVMerlaud open API and hardware relay interfaces connect natively to the full range of life safety, environmental, security, and building automation systems found in modern commercial and industrial facilities — no rip-and-replace of the systems you already trust.",
+    "categories": [
+      {
+        "id": "cat-1",
+        "label": "Life Safety",
+        "color": "accent",
+        "systems": [
+          {
+            "id": "ls-1",
+            "name": "Fire Detection & Alarm Systems (FDAS)",
+            "detail": "Dry contact, IP relay, protocol bridge"
+          },
+          {
+            "id": "ls-2",
+            "name": "Smoke Detection Systems",
+            "detail": "Zone-mapped trigger routing"
+          },
+          {
+            "id": "ls-3",
+            "name": "Sprinkler & Suppression Systems",
+            "detail": "Event-triggered PA override"
+          },
+          {
+            "id": "ls-4",
+            "name": "Emergency Lighting Systems",
+            "detail": "Coordinated evacuation sequencing"
+          },
+          {
+            "id": "ls-5",
+            "name": "Mass Notification Systems (MNS)",
+            "detail": "Multi-channel alert distribution"
+          }
+        ]
+      },
+      {
+        "id": "cat-2",
+        "label": "Environmental & IoT",
+        "color": "primary",
+        "systems": [
+          {
+            "id": "env-1",
+            "name": "CO₂ Sensors",
+            "detail": "Threshold-triggered announcements"
+          },
+          {
+            "id": "env-2",
+            "name": "O₂ / Oxygen Depletion Sensors",
+            "detail": "Confined space safety alerts"
+          },
+          {
+            "id": "env-3",
+            "name": "CO / Carbon Monoxide Detectors",
+            "detail": "Automated hazard broadcasts"
+          },
+          {
+            "id": "env-4",
+            "name": "Air Quality Monitoring (AQI)",
+            "detail": "IoT sensor integration via API"
+          },
+          {
+            "id": "env-5",
+            "name": "Temperature & Humidity Sensors",
+            "detail": "BMS-linked environmental alerts"
+          },
+          {
+            "id": "env-6",
+            "name": "Flood & Water Leak Detectors",
+            "detail": "Zone-specific warning broadcasts"
+          }
+        ]
+      },
+      {
+        "id": "cat-3",
+        "label": "Security & Surveillance",
+        "color": "primary",
+        "systems": [
+          {
+            "id": "sec-1",
+            "name": "CCTV / Video Surveillance (VMS)",
+            "detail": "Event-triggered audio response"
+          },
+          {
+            "id": "sec-2",
+            "name": "Access Control Systems (ACS)",
+            "detail": "Door event announcement triggers"
+          },
+          {
+            "id": "sec-3",
+            "name": "Intrusion Detection / Burglar Alarm",
+            "detail": "Zone-mapped alert broadcasts"
+          },
+          {
+            "id": "sec-4",
+            "name": "Perimeter Security Systems",
+            "detail": "Automated deterrent messaging"
+          },
+          {
+            "id": "sec-5",
+            "name": "Visitor Management Systems",
+            "detail": "Arrival and wayfinding announcements"
+          }
+        ]
+      },
+      {
+        "id": "cat-4",
+        "label": "Building Automation",
+        "color": "accent",
+        "systems": [
+          {
+            "id": "bms-1",
+            "name": "Building Management Systems (BMS)",
+            "detail": "BACnet, Modbus, KNX, LonWorks"
+          },
+          {
+            "id": "bms-2",
+            "name": "HVAC & Mechanical Systems",
+            "detail": "Maintenance and fault alerting"
+          },
+          {
+            "id": "bms-3",
+            "name": "Elevator & Lift Control Systems",
+            "detail": "Floor arrival and emergency comms"
+          },
+          {
+            "id": "bms-4",
+            "name": "Lighting Control Systems (DALI)",
+            "detail": "Coordinated scene and alert response"
+          },
+          {
+            "id": "bms-5",
+            "name": "Energy Management Systems (EMS)",
+            "detail": "Demand-response notifications"
+          },
+          {
+            "id": "bms-6",
+            "name": "Smart Metering & Sub-metering",
+            "detail": "Threshold alert broadcasting"
+          }
+        ]
+      },
+      {
+        "id": "cat-5",
+        "label": "Communications & AV",
+        "color": "primary",
+        "systems": [
+          {
+            "id": "av-1",
+            "name": "PABX / IP Telephony",
+            "detail": "SIP trunk, paging integration"
+          },
+          {
+            "id": "av-2",
+            "name": "AV Control Systems",
+            "detail": "Crestron, AMX, Control4, Extron"
+          },
+          {
+            "id": "av-3",
+            "name": "Digital Signage Systems",
+            "detail": "Synchronised audio-visual alerts"
+          },
+          {
+            "id": "av-4",
+            "name": "Intercom & Door Entry Systems",
+            "detail": "Two-way PA zone bridging"
+          },
+          {
+            "id": "av-5",
+            "name": "Radio & Paging Systems",
+            "detail": "Legacy system bridging"
+          }
+        ]
+      },
+      {
+        "id": "cat-6",
+        "label": "Open Connectivity",
+        "color": "accent",
+        "systems": [
+          {
+            "id": "oc-1",
+            "name": "REST API & Webhooks",
+            "detail": "Full open API documentation"
+          },
+          {
+            "id": "oc-2",
+            "name": "SNMP Network Monitoring",
+            "detail": "Device health & fault reporting"
+          },
+          {
+            "id": "oc-3",
+            "name": "MQTT / IoT Broker",
+            "detail": "Real-time sensor event ingestion"
+          },
+          {
+            "id": "oc-4",
+            "name": "OPC-UA Industrial Protocol",
+            "detail": "Industrial automation integration"
+          },
+          {
+            "id": "oc-5",
+            "name": "Custom Third-party Systems",
+            "detail": "Bespoke integration on request"
+          }
+        ]
+      }
+    ]
+  },
+  "resilience": {
+    "eyebrow": "Emergency Power Resilience",
+    "headline": "In a real emergency, your PA system should be the last thing to fail.",
+    "body": "When fire, earthquake or total power failure strikes a building, the systems that get people out — emergency pathway lighting, illuminated exit signage and voice communication — are required to keep operating when everything else has stopped. International fire-safety codes place the voice alarm system in exactly the same class as emergency lighting: it must remain fully operational on secondary battery power for a minimum of one hour after loss of mains supply, so evacuation instructions can still be heard when the building is dark and the grid is down.",
+    "points": [
+      {
+        "id": "rp-1",
+        "title": "A regulatory duty, not a feature",
+        "description": "Fire-safety regulations under EN 54-4, BS 5839-8, IEC 60849 and their national equivalents require operators of large public-occupancy premises — airports, transport hubs, shopping centres, stadiums, hospitals, schools and high-rise buildings — to maintain a compliant secondary power supply for their emergency PA system. A small consumer UPS does not meet this duty: it is not built for continuous standby, emergency-grade autonomy or the environmental conditions of a fire event."
+      },
+      {
+        "id": "rp-2",
+        "title": "24 hours standby. One hour of emergency operation. And more.",
+        "description": "WAVMerlaud runs on dedicated, battery-backed emergency power supplies engineered to EN 54-4 — sized for a minimum of 24 hours on standby followed by a full hour of continuous emergency broadcast, and extended further where your local fire code or risk assessment demands it."
+      },
+      {
+        "id": "rp-3",
+        "title": "The same survival window as your exit lights",
+        "description": "Emergency pathway lighting and illuminated exit signage must stay lit for at least one hour in an evacuation. The voice that tells people where to go must last at least as long. WAVMerlaud is engineered to the same survival window — coordinated with your emergency lighting system, not independent of it."
+      },
+      {
+        "id": "rp-4",
+        "title": "It survives the network failure too",
+        "description": "Battery power is only half the story. If mains power, data links or network infrastructure are damaged mid-evacuation, each zone controller continues broadcasting from locally stored evacuation messages on its own independent supply. The last system to fail is the one people are listening to."
+      }
+    ],
+    "note": "Battery autonomy and standby specifications are confirmed per project during the site assessment, in line with your local authority's fire code and occupancy classification."
+  },
+  "cta": {
+    "headline": "Ready to specify WAVMerlaud?",
+    "body": "Our technical team can provide full system design, architecture drawings, EN54 compliance documentation, and hardware specifications for your project.",
+    "primary": "Book a Site Assessment"
+  }
+}

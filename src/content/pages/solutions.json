@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "title": "Spaces — WAVMerlaud IP PA for Every Environment",
+    "description": "WAVMerlaud IP PA for transport hubs, retail & malls, supermarkets, stadia, education campuses, and industrial facilities. EN54-16 certified. Supervised line integrity. One platform."
+  },
+  "hero": {
+    "eyebrow": "Spaces",
+    "headline": "One platform. Every space.",
+    "body": "WAVMerlaud runs the audio estate for transport hubs, retail malls, supermarkets, stadia, campuses, and industrial facilities — with continuous line supervision, EN54-16 certified emergency voice, and a single WAVMerlaud dashboard across every zone."
+  },
+  "sectors": [
+    {
+      "id": "transport",
+      "slug": "transport",
+      "number": "01",
+      "name": "Transport",
+      "tagline": "Mission-critical voice for airports, rail, and transit",
+      "description": "Passenger information, emergency evacuation, and operational announcements across the most demanding environments in the world. WAVMerlaud delivers sub-10ms latency across thousands of zones — from departure gates to underground platforms — with supervised line integrity on every speaker endpoint.",
+      "challenge": "Transport hubs require simultaneous multi-zone broadcasts, redundant failover, and integration with flight information display systems — all under EN54-16 life-safety mandates. A speaker that fails silently in a departure gate is a compliance failure, not just a maintenance issue. WAVMerlaud detects that failure before the next test broadcast.",
+      "outcomes": [
+        {
+          "id": "t1",
+          "stat": "10,000+",
+          "label": "Zones supported"
+        },
+        {
+          "id": "t2",
+          "stat": "<10ms",
+          "label": "End-to-end latency"
+        },
+        {
+          "id": "t3",
+          "stat": "EN54-16",
+          "label": "Certified voice alarm"
+        }
+      ],
+      "features": [
+        {
+          "id": "tf1",
+          "title": "FIDS integration",
+          "body": "Direct API connection to flight information display systems for automated gate and delay announcements."
+        },
+        {
+          "id": "tf2",
+          "title": "Redundant routing",
+          "body": "Dual-path IP routing ensures no single point of failure across the entire PA network."
+        },
+        {
+          "id": "tf3",
+          "title": "Multi-language TTS",
+          "body": "Text-to-speech in 40+ languages for international passenger information."
+        },
+        {
+          "id": "tf4",
+          "title": "Supervised line integrity",
+          "body": "Every speaker circuit supervised continuously — open circuit, short, and impedance faults reported to the dashboard before a test broadcast."
+        }
+      ],
+      "imageSlot": "pages/solutions/transport"
+    },
+    {
+      "id": "retail",
+      "slug": "retail",
+      "number": "02",
+      "name": "Retail & Malls",
+      "tagline": "Managed audio estate for shopping centres",
+      "description": "Shopping centres and retail parks operate audio across dozens of tenancies, common areas, car parks, and service corridors — all of which need background music, paging, and EN54-16 emergency voice. WAVMerlaud manages the entire estate from a single instance, with continuous line supervision and a single dashboard across every zone.",
+      "challenge": "Mall operators inherit a patchwork of incompatible audio systems installed by different tenants and contractors over decades. A fire officer asking whether every speaker in the centre is working should not require a manual walkthrough. WAVMerlaud gives you that answer in real time.",
+      "outcomes": [
+        {
+          "id": "r1",
+          "stat": "1 platform",
+          "label": "BGM, paging, and fire voice"
+        },
+        {
+          "id": "r2",
+          "stat": "Zone-level",
+          "label": "Independent tenancy control"
+        },
+        {
+          "id": "r3",
+          "stat": "EN54-16",
+          "label": "Certified emergency voice"
+        }
+      ],
+      "features": [
+        {
+          "id": "rf1",
+          "title": "Tenancy zoning",
+          "body": "Independent audio environments per tenancy, floor, or area — all managed centrally from WAVMerlaud."
+        },
+        {
+          "id": "rf2",
+          "title": "Scheduled messaging",
+          "body": "Time-based and zone-specific announcements run automatically — no manual triggering required."
+        },
+        {
+          "id": "rf3",
+          "title": "Fire panel interface",
+          "body": "Direct interface to fire alarm panels for automatic EN54-compliant evacuation voice across all zones simultaneously."
+        },
+        {
+          "id": "rf4",
+          "title": "Supervised line integrity",
+          "body": "Every speaker circuit supervised continuously. Fault location to zone and circuit — not just loop level."
+        }
+      ],
+      "imageSlot": "pages/solutions/commercial"
+    },
+    {
+      "id": "supermarkets",
+      "slug": "supermarkets",
+      "number": "03",
+      "name": "Supermarkets & QSR",
+      "tagline": "Zoned audio and in-store messaging for high-footfall retail",
+      "description": "Supermarkets and quick-service restaurants need reliable background music, staff paging, and scheduled messaging across dozens or hundreds of sites — with EN54-16 emergency voice on every one. WAVMerlaud manages the full audio estate centrally, with per-site and per-zone scheduling, and supervised line integrity so a failed speaker is reported before a customer notices.",
+      "challenge": "Multi-site grocery and QSR operators manage audio through a mix of legacy systems, site-by-site contractors, and manual scheduling. A campaign that should play across 200 stores requires individual configuration on each. A speaker failure in a food preparation area goes undetected until a staff member reports it.",
+      "outcomes": [
+        {
+          "id": "sq1",
+          "stat": "200+",
+          "label": "Sites on one platform"
+        },
+        {
+          "id": "sq2",
+          "stat": "Zone-level",
+          "label": "Scheduled messaging"
+        },
+        {
+          "id": "sq3",
+          "stat": "EN54-16",
+          "label": "Certified emergency voice"
+        }
+      ],
+      "features": [
+        {
+          "id": "sqf1",
+          "title": "Centralised scheduling",
+          "body": "Push background music and announcements to any combination of sites and zones from a single WAVMerlaud dashboard."
+        },
+        {
+          "id": "sqf2",
+          "title": "Supervised line integrity",
+          "body": "Every speaker circuit supervised continuously. A failed speaker in any aisle or preparation area is reported immediately — not at the next test broadcast."
+        },
+        {
+          "id": "sqf3",
+          "title": "Staff paging",
+          "body": "Zone-level staff paging with priority override of background music. Checkout calls, spill alerts, and security messages without interrupting the whole store."
+        },
+        {
+          "id": "sqf4",
+          "title": "Fire panel interface",
+          "body": "Direct interface to fire alarm panels for automatic EN54-compliant evacuation voice across all zones."
+        }
+      ],
+      "imageSlot": "pages/solutions/commercial"
+    },
+    {
+      "id": "stadia",
+      "slug": "stadia",
+      "number": "04",
+      "name": "Stadia & Venues",
+      "tagline": "BS 8524-compliant crowd management audio for high-capacity venues",
+      "description": "High-capacity venues face a unique combination of acoustic challenges: crowd noise, complex geometry, and the legal requirement under BS 8524 to deliver intelligible emergency voice to every seat. WAVMerlaud's zone-level control and continuous monitoring meet that standard without compromise.",
+      "challenge": "Stadia operators must demonstrate to licensing authorities that their voice alarm system can reach every spectator with intelligible speech under crowd noise conditions. BS 8524 compliance requires documented evidence — not just a commissioning certificate.",
+      "outcomes": [
+        {
+          "id": "s1",
+          "stat": "BS 8524",
+          "label": "Crowd management compliant"
+        },
+        {
+          "id": "s2",
+          "stat": "STI >0.5",
+          "label": "Speech intelligibility"
+        },
+        {
+          "id": "s3",
+          "stat": "100%",
+          "label": "Zone coverage verified"
+        }
+      ],
+      "features": [
+        {
+          "id": "sf1",
+          "title": "BS 8524 compliance",
+          "body": "System design and documentation aligned to BS 8524 requirements for crowd management voice alarm in sports grounds."
+        },
+        {
+          "id": "sf2",
+          "title": "High-SPL zone control",
+          "body": "Per-zone level management to achieve required STI scores under crowd noise conditions."
+        },
+        {
+          "id": "sf3",
+          "title": "Event mode scheduling",
+          "body": "Pre-programmed announcement sequences for pre-match, in-play, and evacuation scenarios."
+        },
+        {
+          "id": "sf4",
+          "title": "Supervised line integrity",
+          "body": "Every speaker endpoint supervised continuously — fault reports available to the safety officer in real time."
+        }
+      ],
+      "imageSlot": "pages/solutions/stadia"
+    },
+    {
+      "id": "education",
+      "slug": "education",
+      "number": "05",
+      "name": "Education & Healthcare",
+      "tagline": "BB93-compliant audio for campuses where safety and acoustics both matter",
+      "description": "Schools, universities, and healthcare facilities need PA systems that serve daily operations, lockdown protocols, and fire evacuation — all within the acoustic constraints of BB93 and the life-safety requirements of EN54. WAVMerlaud delivers a single managed platform across every building on campus, with Merlaud bridge devices connecting existing 100V line infrastructure so there is no rip-and-replace.",
+      "challenge": "Education estates span multiple buildings, often added over decades, with incompatible legacy audio infrastructure. Healthcare facilities add the complexity of noise-sensitive clinical areas alongside high-priority emergency zones. The answer is not a new system for each building — it is one platform that bridges the old and manages the new.",
+      "outcomes": [
+        {
+          "id": "e1",
+          "stat": "Multi-site",
+          "label": "One WAVMerlaud instance"
+        },
+        {
+          "id": "e2",
+          "stat": "30 sec",
+          "label": "Full-campus alert time"
+        },
+        {
+          "id": "e3",
+          "stat": "Legacy",
+          "label": "100V line bridge — no rip-and-replace"
+        }
+      ],
+      "features": [
+        {
+          "id": "ef1",
+          "title": "Bell scheduling",
+          "body": "Automated period bells, announcements, and timetable-linked audio events across all buildings."
+        },
+        {
+          "id": "ef2",
+          "title": "Lockdown protocols",
+          "body": "One-touch campus-wide lockdown with pre-recorded and live voice capability."
+        },
+        {
+          "id": "ef3",
+          "title": "Legacy bridge",
+          "body": "Merlaud hardware bridges existing 100V line infrastructure into the IP network — no rip-and-replace required."
+        },
+        {
+          "id": "ef4",
+          "title": "Multi-site management",
+          "body": "Manage every campus from a single WAVMerlaud instance with per-site access controls and independent zone scheduling."
+        }
+      ],
+      "imageSlot": "pages/solutions/education"
+    },
+    {
+      "id": "industrial",
+      "slug": "industrial",
+      "number": "06",
+      "name": "Industrial & Manufacturing",
+      "tagline": "Hazardous-area PA and supervised safety voice for industrial facilities",
+      "description": "Manufacturing plants, warehouses, and process facilities need PA systems that operate reliably in high-noise, high-humidity, and potentially hazardous environments — and that integrate with safety systems including gas detection, fire suppression, and emergency shutdown. WAVMerlaud's hardware endpoints are rated for industrial environments, and WAVMerlaud integrates with the full range of industrial safety and automation systems.",
+      "challenge": "Industrial PA systems are often the last line of communication in an emergency — and the first to be neglected in maintenance schedules. A speaker in a noisy production area that has failed silently is a safety risk. WAVMerlaud's continuous line supervision means that failure is reported before the next safety drill.",
+      "outcomes": [
+        {
+          "id": "i1",
+          "stat": "IP65+",
+          "label": "Rated hardware endpoints"
+        },
+        {
+          "id": "i2",
+          "stat": "ATEX",
+          "label": "Hazardous area options"
+        },
+        {
+          "id": "i3",
+          "stat": "EN54-16",
+          "label": "Certified emergency voice"
+        }
+      ],
+      "features": [
+        {
+          "id": "if1",
+          "title": "Gas & hazard integration",
+          "body": "Direct integration with gas detection, fire suppression, and emergency shutdown systems for automated safety announcements."
+        },
+        {
+          "id": "if2",
+          "title": "High-noise zone design",
+          "body": "Acoustic modelling for high-ambient-noise environments — ensuring speech intelligibility in production areas and loading docks."
+        },
+        {
+          "id": "if3",
+          "title": "Supervised line integrity",
+          "body": "Continuous supervision of every speaker circuit. A failed speaker in any zone is reported immediately — not discovered during a safety drill."
+        },
+        {
+          "id": "if4",
+          "title": "BMS and SCADA integration",
+          "body": "Native integration with BMS, SCADA, and industrial automation systems via BACnet, Modbus, OPC-UA, and MQTT."
+        }
+      ],
+      "imageSlot": "pages/solutions/stadia"
+    }
+  ],
+  "cta": {
+    "headline": "Not sure which solution fits your project?",
+    "body": "Our engineers will assess your site, model the acoustic environment, and recommend the right WAVMerlaud configuration — at no cost.",
+    "primary": "Book a Site Assessment"
+  }
+}

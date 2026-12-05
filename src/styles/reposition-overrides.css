@@ -1,0 +1,71 @@
+/* Auto-generated reposition overrides — do not edit manually */
+
+img[src$="/airo-assets/images/uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw"] {
+  object-fit: cover !important;
+  object-position: 20% 60% !important;
+  transform: scale(1.3000000000000003) !important;
+  transform-origin: 20% 60% !important;
+}
+
+:has(> img[src$="/airo-assets/images/uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw?_v=1789708664664"] {
+  object-fit: cover !important;
+  object-position: 0% 30% !important;
+  transform: scale(1.3000000000000003) !important;
+  transform-origin: 0% 30% !important;
+}
+
+:has(> img[src$="/airo-assets/images/uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw?_v=1789708664664"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/imported/image-1789728492075?_v=1789728664216&_t=1790680152900"] {
+  object-fit: cover !important;
+  object-position: 50% 5% !important;
+}
+
+img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637&_t=1791551614639"] {
+  object-fit: cover !important;
+  object-position: 35% 20% !important;
+  transform: scale(1.8000000000000007) !important;
+  transform-origin: 35% 20% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637&_t=1791551614639"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/uploads/hero-e3cd21cpcm-1789702367717-file-ayzqndunob?_v=1790679522235"] {
+  object-fit: cover !important;
+  object-position: 0% 50% !important;
+}
+
+img[src$="/id/495558440/photo/music-vu-meters-with-dynamic-lights.jpg?b=1&s=2048x2048&w=0&k=20&c=IEc4mVDrbKJTwK7-WsyN0AzbuIHIWl51lMk_Nv2yynU="] {
+  object-fit: cover !important;
+  object-position: 0% 50% !important;
+}
+
+img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637"] {
+  object-fit: cover !important;
+  object-position: 35% 10% !important;
+  transform: scale(1.7000000000000006) !important;
+  transform-origin: 35% 10% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637&_t=1791553058167"] {
+  object-fit: cover !important;
+  object-position: 35% 10% !important;
+  transform: scale(1.1) !important;
+  transform-origin: 35% 10% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/home/control-room?_v=1791551613637&_t=1791553058167"]) {
+  overflow: hidden;
+}

@@ -1,0 +1,882 @@
+{
+  "pages/home/control-room": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-control-room-55e005fd.jpg",
+    "searchQuery": "merlaud bridge analog to ip converter device",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-control-room-771df870.jpg",
+      "https://img1.wsimg.com/isteam/getty/2248249169",
+      "https://img1.wsimg.com/isteam/getty/2291570419",
+      "https://img1.wsimg.com/isteam/getty/2186059743",
+      "https://img1.wsimg.com/isteam/getty/2248249153"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T02:41:39.955Z",
+    "lastUpdated": "2026-10-09T13:37:37.197Z",
+    "alternativeGettyIds": [
+      "",
+      "2248249169",
+      "2291570419",
+      "2186059743",
+      "2248249153"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-control-room-771df870.jpg": "e3cd21cpcm_1791551608065_file_Xei1BeIPA3.jpeg",
+      "/airo-assets/uploads/pages-home-control-room-55e005fd.jpg": "e3cd21cpcm_1791553052633_file_T9cqL6wFvj.jpeg"
+    },
+    "uploadContentHash": "cb86a432efa09fa2d9cb6fcc3dfb37183fad34e4c5131e8114dc5ef5ec696381",
+    "resizedUrl": "/airo-assets/uploads/variants/be952c9c178000f7d40b3c8a59cd11ff.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-control-room-55e005fd.jpg",
+      "sourceBytes": 219083,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "merlaud bridge analog to ip converter device"
+  },
+  "pages/home/hero-pa-installation": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/874492996",
+    "searchQuery": "professional public address speaker system large venue transport hub",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/505564053",
+      "https://img1.wsimg.com/isteam/getty/1473259311",
+      "https://img1.wsimg.com/isteam/getty/2251087151",
+      "https://img1.wsimg.com/isteam/getty/1263012168"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-18T02:41:41.591Z",
+    "lastUpdated": "2026-09-18T02:41:41.591Z",
+    "gettyId": "874492996",
+    "alternativeGettyIds": [
+      "505564053",
+      "1473259311",
+      "2251087151",
+      "1263012168"
+    ]
+  },
+  "pages/home/network-infrastructure": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2222941399",
+    "searchQuery": "network infrastructure data center server room technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2276530037",
+      "https://img1.wsimg.com/isteam/getty/2219480019",
+      "https://img1.wsimg.com/isteam/getty/2216426330"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-18T02:41:43.356Z",
+    "lastUpdated": "2026-09-18T02:41:43.356Z",
+    "gettyId": "2222941399",
+    "alternativeGettyIds": [
+      "2276530037",
+      "2219480019",
+      "2216426330"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-e4913b21.png",
+    "searchQuery": "",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-transparent-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/c0a3b0a7-ce0c-410b-b883-68ceb9b89121/transparent-14297878-bdab-43ce-a66d-e18b71cccfa6/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-transparent-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-mug-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-card-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-tshirt-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-box-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-mug-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-card-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-tshirt-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/2fc2873d-9c37-463c-b048-652f294309c7/session/5e69f28b-3522-4aab-a59d-a71bcd398d53/horizontal-mockup-box-da22205b-1338-4acd-a43e-4d7ab3d3ff1b/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T02:41:49.884Z",
+    "lastUpdated": "2026-09-18T03:31:34.337Z",
+    "surfaceMode": "light",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-horizontal-e4913b21.png",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-e4913b21.png": "e3cd21cpcm_1789702282929_file_OWGnwDp70w.png"
+    },
+    "uploadContentHash": "4b421c79c3f9b7dd073f66983b3cadf2625c184aa06b25e3bf11d7359d05f444",
+    "naturalOrientation": "square"
+  },
+  "logo/primary": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-primary-e4913b21.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-primary-e4913b21.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/logo-primary-6fc60691.png"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-primary-6fc60691.png": "upload-1789699181095-Z4ChGC_n.jpeg",
+      "/airo-assets/uploads/logo-primary-e4913b21.png": "e3cd21cpcm_1789702282929_file_OWGnwDp70w.png"
+    },
+    "uploadContentHash": "4b421c79c3f9b7dd073f66983b3cadf2625c184aa06b25e3bf11d7359d05f444",
+    "createdAt": "2026-09-18T02:41:49.885Z",
+    "lastUpdated": "2026-09-18T03:31:34.338Z",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-vertical-b1610b9e.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-b1610b9e.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/logo-vertical-4793a581.png"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-vertical-4793a581.png": "upload-1789699181095-Z4ChGC_n.jpeg",
+      "/airo-assets/uploads/logo-vertical-b1610b9e.png": "e3cd21cpcm_1789702282929_file_OWGnwDp70w.png"
+    },
+    "uploadContentHash": "4b421c79c3f9b7dd073f66983b3cadf2625c184aa06b25e3bf11d7359d05f444",
+    "createdAt": "2026-09-18T02:41:49.885Z",
+    "lastUpdated": "2026-09-18T03:31:34.338Z",
+    "naturalOrientation": "vertical"
+  },
+  "logo/favicon": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-favicon-1bc7cb26.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-1bc7cb26.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/logo-favicon-02bc996d.png"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-02bc996d.png": "upload-1789699181095-Z4ChGC_n.jpeg",
+      "/airo-assets/uploads/logo-favicon-1bc7cb26.png": "e3cd21cpcm_1789702282929_file_OWGnwDp70w.png"
+    },
+    "uploadContentHash": "4b421c79c3f9b7dd073f66983b3cadf2625c184aa06b25e3bf11d7359d05f444",
+    "createdAt": "2026-09-18T02:41:49.885Z",
+    "lastUpdated": "2026-09-18T03:31:34.338Z"
+  },
+  "pages/solutions/transport": {
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "video",
+    "currentUrl": "https://blobby.wsimg.com/getty/videos/624565276",
+    "searchQuery": "transport logistics network solutions overview",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/172672886",
+      "https://img1.wsimg.com/isteam/getty/2176629954",
+      "https://img1.wsimg.com/isteam/getty/2278154195"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T02:58:20.127Z",
+    "lastUpdated": "2026-09-18T03:47:24.365Z",
+    "gettyId": "624565276",
+    "alternativeGettyIds": [
+      "172672886",
+      "2176629954",
+      "2278154195"
+    ],
+    "caption": "transport logistics network solutions overview"
+  },
+  "pages/solutions/education": {
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "video",
+    "currentUrl": "https://blobby.wsimg.com/getty/videos/1454347525",
+    "searchQuery": "students learning with digital technology tools",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2190479033",
+      "https://img1.wsimg.com/isteam/getty/2190479852",
+      "https://img1.wsimg.com/isteam/getty/2172433116"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T02:58:21.982Z",
+    "lastUpdated": "2026-09-18T04:48:26.908Z",
+    "gettyId": "1454347525",
+    "alternativeGettyIds": [
+      "2190479033",
+      "2190479852",
+      "2172433116"
+    ],
+    "caption": "students learning with digital technology tools"
+  },
+  "pages/solutions/stadia": {
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2196751437",
+    "searchQuery": "large stadium arena crowd sports event aerial view",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/536506321",
+      "https://img1.wsimg.com/isteam/getty/2196751620"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-18T02:58:23.045Z",
+    "lastUpdated": "2026-09-18T02:58:23.045Z",
+    "gettyId": "2196751437",
+    "alternativeGettyIds": [
+      "536506321",
+      "2196751620"
+    ]
+  },
+  "pages/solutions/commercial": {
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2209753844",
+    "searchQuery": "grocery store refrigerated aisle perspective",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/92277793",
+      "https://img1.wsimg.com/isteam/getty/2133221223",
+      "https://img1.wsimg.com/isteam/getty/2209753844",
+      "https://blobby.wsimg.com/getty/videos/2252357118",
+      "https://img1.wsimg.com/isteam/getty/2289063399",
+      "https://img1.wsimg.com/isteam/getty/2284234428",
+      "https://img1.wsimg.com/isteam/getty/109350378"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T02:58:24.464Z",
+    "lastUpdated": "2026-09-22T13:40:01.013Z",
+    "gettyId": "2209753844",
+    "alternativeGettyIds": [
+      "92277793",
+      "2133221223",
+      "2209753844",
+      "2252357118",
+      "2289063399",
+      "2284234428",
+      "109350378"
+    ],
+    "caption": "grocery store refrigerated aisle perspective"
+  },
+  "pages/about/partnership": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/157307835",
+    "searchQuery": "antique map france western europe regions",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1313742092",
+      "https://img1.wsimg.com/isteam/getty/1159401925",
+      "https://img1.wsimg.com/isteam/getty/1570735722"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T03:03:04.753Z",
+    "lastUpdated": "2026-09-29T11:10:33.635Z",
+    "gettyId": "157307835",
+    "alternativeGettyIds": [
+      "1313742092",
+      "1159401925",
+      "1570735722"
+    ],
+    "caption": "antique map france western europe regions"
+  },
+  "uploads/hero-e3cd21cpcm-1789702367717-file-ayzqndunob": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/495558440",
+    "searchQuery": "digital grid pattern glowing neon perspective",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-559b7272.jpg",
+      "https://blobby.wsimg.com/getty/videos/2250504706",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-fe7bd37d.jpg",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-979ab49d.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T03:32:52.827Z",
+    "lastUpdated": "2026-10-09T13:21:29.681Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-979ab49d.jpg": "e3cd21cpcm_1789702367717_file_aYzQndunOB.jpeg",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-fe7bd37d.jpg": "e3cd21cpcm_1789702995665_file_4GeVAMbfQW.jpeg",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-559b7272.jpg": "e3cd21cpcm_1790679516725_file_EIU9Ofw9Mi.jpeg"
+    },
+    "uploadContentHash": "4d4b18293b15af51ec28628b9c5c1a5ca2034e605cfb3f0440540b5794879ab8",
+    "alternativeGettyIds": [
+      "",
+      "2250504706",
+      "",
+      ""
+    ],
+    "gettyId": "495558440",
+    "caption": "digital grid pattern glowing neon perspective"
+  },
+  "imported/image-1789703244925": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "best_match",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2280132471",
+    "searchQuery": "modern airport terminal interior travellers",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2279290947",
+      "https://img1.wsimg.com/isteam/getty/2237055356"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T03:47:24.926Z",
+    "lastUpdated": "2026-11-15T08:41:37.528Z",
+    "gettyId": "2280132471",
+    "alternativeGettyIds": [
+      "2279290947",
+      "2237055356"
+    ]
+  },
+  "imported/image-1789706907503": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276000543",
+    "searchQuery": "commuter train on electrified tracks tropical region",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2190479033"
+    ],
+    "userModified": true,
+    "displacedFrom": "pages/solutions/education",
+    "createdAt": "2026-09-18T04:48:27.504Z",
+    "lastUpdated": "2026-09-29T11:07:05.323Z",
+    "gettyId": "2276000543",
+    "caption": "commuter train on electrified tracks tropical region"
+  },
+  "imported/image-1789706969213": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "best_match",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2250658791",
+    "searchQuery": "high speed train station platform France",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2224470236",
+      "https://img1.wsimg.com/isteam/getty/2197650900"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T04:49:29.214Z",
+    "lastUpdated": "2026-11-15T08:41:45.087Z",
+    "gettyId": "2250658791",
+    "alternativeGettyIds": [
+      "2224470236",
+      "2197650900"
+    ]
+  },
+  "uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-b47cc218.jpg",
+    "searchQuery": "pitx ip pa audio system terminal monitoring dashboard",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239372581",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-fe7bd37d.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T05:17:44.664Z",
+    "lastUpdated": "2026-10-01T06:54:50.991Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-fe7bd37d.jpg": "e3cd21cpcm_1789702995665_file_4GeVAMbfQW.jpeg",
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-b47cc218.jpg": "e3cd21cpcm_1790837685933_file_RvX8kjX4m3.jpeg"
+    },
+    "uploadContentHash": "fde6c7e9d0dc40467bbd676b45a4b820ade8316f897da7e6503ffa1c472041be",
+    "alternativeGettyIds": [
+      "2239372581",
+      ""
+    ],
+    "caption": "pitx ip pa audio system terminal monitoring dashboard"
+  },
+  "blog/ip-pa-transport-hubs": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2241773705",
+    "searchQuery": "IP network audio speaker system professional installation",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/471286556",
+      "https://img1.wsimg.com/isteam/getty/2243595718",
+      "https://img1.wsimg.com/isteam/getty/874492996",
+      "https://img1.wsimg.com/isteam/getty/1124684277"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-18T08:20:30.661Z",
+    "lastUpdated": "2026-09-18T10:50:12.546Z",
+    "gettyId": "2241773705",
+    "alternativeGettyIds": [
+      "471286556",
+      "2243595718",
+      "874492996",
+      "1124684277"
+    ],
+    "caption": "white outdoor speaker mounted wall"
+  },
+  "imported/image-1789728492075": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-fe7bd37d.jpg",
+    "searchQuery": "data analytics dashboard live fleet monitoring",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2238462671"
+    ],
+    "userModified": true,
+    "displacedFrom": "imported/image-1789728445216",
+    "createdAt": "2026-09-18T10:48:12.077Z",
+    "lastUpdated": "2026-09-29T11:09:11.770Z",
+    "caption": "data analytics dashboard live fleet monitoring"
+  },
+  "imported/image-1789728664745": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2238462671",
+    "searchQuery": "white speakers mounted on metal pole",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2238462671"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1789728492075",
+    "createdAt": "2026-09-18T10:51:04.747Z",
+    "lastUpdated": "2026-09-18T10:51:04.747Z",
+    "caption": "white speakers mounted on metal pole"
+  },
+  "imported/image-1790084355724": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2133221223",
+    "searchQuery": "modern shopping mall interior corridor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2133221223"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/solutions/commercial",
+    "createdAt": "2026-09-22T13:39:15.725Z",
+    "lastUpdated": "2026-09-22T13:39:15.725Z",
+    "caption": "modern shopping mall interior corridor"
+  },
+  "pages/solutions/retail": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/92277793",
+    "searchQuery": "modern shopping mall interior atrium",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232438548",
+      "https://img1.wsimg.com/isteam/getty/2263852226",
+      "https://img1.wsimg.com/isteam/getty/1253594454"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-22T13:42:03.883Z",
+    "lastUpdated": "2026-09-22T13:43:20.820Z",
+    "alternativeGettyIds": [
+      "2232438548",
+      "2263852226",
+      "1253594454"
+    ],
+    "caption": "modern shopping mall interior atrium"
+  },
+  "pages/solutions/supermarkets": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1627369321",
+    "searchQuery": "grocery store refrigerated aisle products",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2266999436",
+      "https://img1.wsimg.com/isteam/getty/2149449737",
+      "https://img1.wsimg.com/isteam/getty/1169088114"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-22T13:42:06.267Z",
+    "lastUpdated": "2026-09-22T13:43:41.773Z",
+    "gettyId": "1627369321",
+    "alternativeGettyIds": [
+      "2266999436",
+      "2149449737",
+      "1169088114"
+    ],
+    "caption": "grocery store refrigerated aisle products"
+  },
+  "pages/solutions/industrial": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1421461349",
+    "searchQuery": "automated warehouse with robotic systems",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1415377998",
+      "https://img1.wsimg.com/isteam/getty/2236209857",
+      "https://img1.wsimg.com/isteam/getty/1425618091"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-22T13:42:07.438Z",
+    "lastUpdated": "2026-09-22T13:44:16.607Z",
+    "gettyId": "1421461349",
+    "alternativeGettyIds": [
+      "1415377998",
+      "2236209857",
+      "1425618091"
+    ],
+    "caption": "automated warehouse with robotic systems"
+  },
+  "imported/image-1790084601287": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2232438548",
+    "searchQuery": "blurred shopping mall interior with people",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232438548"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/solutions/retail",
+    "createdAt": "2026-09-22T13:43:21.288Z",
+    "lastUpdated": "2026-09-22T13:43:21.288Z",
+    "caption": "blurred shopping mall interior with people"
+  },
+  "imported/image-1790084622141": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266999436",
+    "searchQuery": "organic products shelf supermarket aisle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2266999436"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/solutions/supermarkets",
+    "createdAt": "2026-09-22T13:43:42.143Z",
+    "lastUpdated": "2026-09-22T13:43:42.143Z",
+    "caption": "organic products shelf supermarket aisle"
+  },
+  "imported/image-1790084657008": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1415377998",
+    "searchQuery": "factory workers assembling industrial equipment overhead view",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1415377998"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/solutions/industrial",
+    "createdAt": "2026-09-22T13:44:17.009Z",
+    "lastUpdated": "2026-09-22T13:44:17.009Z",
+    "caption": "factory workers assembling industrial equipment overhead view"
+  },
+  "uploads/hero-e3cd21cpcm-1790672406144-file-c-hqmvdkj9": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790672406144-file-c-hqmvdkj9-f3423949.jpg",
+    "searchQuery": "technician troubleshooting server equipment problem",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-29T09:00:23.191Z",
+    "lastUpdated": "2026-09-29T09:00:23.191Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790672406144-file-c-hqmvdkj9-f3423949.jpg": "e3cd21cpcm_1790672406144_file_C-HQMvDKJ9.jpeg"
+    },
+    "uploadContentHash": "c728cc737146aca1203a797f6435affffae6e19d9ac6d4dfaf06916860ebeca1",
+    "caption": "technician troubleshooting server equipment problem"
+  },
+  "pages/home/problem-engineer": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-problem-engineer-f3423949.jpg",
+    "searchQuery": "technician troubleshooting server equipment problem",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-29T09:00:30.439Z",
+    "lastUpdated": "2026-09-29T09:00:30.439Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-problem-engineer-f3423949.jpg": "e3cd21cpcm_1790672406144_file_C-HQMvDKJ9.jpeg"
+    },
+    "uploadContentHash": "c728cc737146aca1203a797f6435affffae6e19d9ac6d4dfaf06916860ebeca1",
+    "caption": "technician troubleshooting server equipment problem"
+  },
+  "imported/image-1790677357053": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-fe7bd37d.jpg",
+    "searchQuery": "data analytics dashboard live fleet monitoring",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-fe7bd37d.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw",
+    "createdAt": "2026-09-29T10:22:37.055Z",
+    "lastUpdated": "2026-09-29T10:22:37.055Z",
+    "caption": "data analytics dashboard live fleet monitoring"
+  },
+  "uploads/hero-e3cd21cpcm-1790677712811-file-737aeyuhmq": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790677712811-file-737aeyuhmq-c81070a5.jpg",
+    "searchQuery": "two women chatting airport check-in counter",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-29T10:28:38.853Z",
+    "lastUpdated": "2026-09-29T10:28:38.853Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790677712811-file-737aeyuhmq-c81070a5.jpg": "e3cd21cpcm_1790677712811_file_737AeYUhmq.jpg"
+    },
+    "uploadContentHash": "51ac58993673687ed11f83be4687c23411f9cf2b1828472b127b1140cb767248",
+    "caption": "two women chatting airport check-in counter"
+  },
+  "pages/spaces/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-spaces-hero-8d4a41ca.jpg",
+    "searchQuery": "flight attendant walking through airport terminal",
+    "alternatives": [
+      "/airo-assets/uploads/pages-spaces-hero-48e78935.jpg",
+      "/airo-assets/uploads/pages-spaces-hero-c81070a5.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-29T10:28:45.804Z",
+    "lastUpdated": "2026-09-29T10:40:02.908Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-spaces-hero-c81070a5.jpg": "e3cd21cpcm_1790677712811_file_737AeYUhmq.jpg",
+      "/airo-assets/uploads/pages-spaces-hero-48e78935.jpg": "e3cd21cpcm_1790677921124_file_e1sSPx8cut.jpg",
+      "/airo-assets/uploads/pages-spaces-hero-8d4a41ca.jpg": "e3cd21cpcm_1790678361326_file_WdWNdgtHof.jpeg"
+    },
+    "uploadContentHash": "5ae59c7ed5bacbc9604f7a9552fdce1710200ab685d3f458ab9a54c1964264c3",
+    "caption": "flight attendant walking through airport terminal"
+  },
+  "uploads/hero-e3cd21cpcm-1790678361326-file-wdwndgthof": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790678361326-file-wdwndgthof-8d4a41ca.jpg",
+    "searchQuery": "flight attendant walking through airport terminal",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-29T10:39:53.041Z",
+    "lastUpdated": "2026-09-29T10:39:53.041Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790678361326-file-wdwndgthof-8d4a41ca.jpg": "e3cd21cpcm_1790678361326_file_WdWNdgtHof.jpeg"
+    },
+    "uploadContentHash": "5ae59c7ed5bacbc9604f7a9552fdce1710200ab685d3f458ab9a54c1964264c3",
+    "caption": "flight attendant walking through airport terminal"
+  },
+  "imported/image-1790679995447": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/172672886",
+    "searchQuery": "busy airport terminal with directional signs",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/172672886"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1789703244925",
+    "createdAt": "2026-09-29T11:06:35.449Z",
+    "lastUpdated": "2026-09-29T11:06:35.449Z",
+    "caption": "busy airport terminal with directional signs"
+  },
+  "imported/image-1790680025775": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2190479033",
+    "searchQuery": "people relaxing in modern building atrium",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2190479033"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1789706907503",
+    "createdAt": "2026-09-29T11:07:05.778Z",
+    "lastUpdated": "2026-09-29T11:07:05.778Z",
+    "caption": "people relaxing in modern building atrium"
+  },
+  "imported/image-1790680080693": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289063399",
+    "searchQuery": "office workers across multiple glass floors",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2289063399"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1789706969213",
+    "createdAt": "2026-09-29T11:08:00.694Z",
+    "lastUpdated": "2026-09-29T11:08:00.694Z",
+    "caption": "office workers across multiple glass floors"
+  },
+  "imported/image-1790680234042": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1313742092",
+    "searchQuery": "business handshake digital network connection",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1313742092"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/about/partnership",
+    "createdAt": "2026-09-29T11:10:34.045Z",
+    "lastUpdated": "2026-09-29T11:10:34.045Z",
+    "caption": "business handshake digital network connection"
+  },
+  "imported/image-1790837691667": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2239372581",
+    "searchQuery": "digital data streams flowing through cyberspace",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239372581"
+    ],
+    "userModified": false,
+    "displacedFrom": "uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw",
+    "createdAt": "2026-10-01T06:54:51.668Z",
+    "lastUpdated": "2026-10-01T06:54:51.668Z",
+    "caption": "digital data streams flowing through cyberspace"
+  },
+  "uploads/hero-e3cd21cpcm-1790837685933-file-rvx8kjx4m3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790837685933-file-rvx8kjx4m3-b47cc218.jpg",
+    "searchQuery": "pitx ip pa audio system terminal monitoring dashboard",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-10-01T07:33:30.243Z",
+    "lastUpdated": "2026-10-01T07:33:30.243Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790837685933-file-rvx8kjx4m3-b47cc218.jpg": "e3cd21cpcm_1790837685933_file_RvX8kjX4m3.jpeg"
+    },
+    "uploadContentHash": "fde6c7e9d0dc40467bbd676b45a4b820ade8316f897da7e6503ffa1c472041be",
+    "caption": "pitx ip pa audio system terminal monitoring dashboard"
+  },
+  "imported/image-1791551614490": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248249169",
+    "searchQuery": "audio equipment rack with amplifiers",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2248249169"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/control-room",
+    "createdAt": "2026-10-09T13:13:34.490Z",
+    "lastUpdated": "2026-10-09T13:13:34.490Z",
+    "caption": "audio equipment rack with amplifiers"
+  },
+  "imported/image-1791552090181": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-559b7272.jpg",
+    "searchQuery": "smart building management system monitoring mall",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-559b7272.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "uploads/hero-e3cd21cpcm-1789702367717-file-ayzqndunob",
+    "createdAt": "2026-10-09T13:21:30.181Z",
+    "lastUpdated": "2026-10-09T13:21:30.181Z",
+    "caption": "smart building management system monitoring mall"
+  },
+  "imported/image-1791553057793": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-control-room-771df870.jpg",
+    "searchQuery": "hand holding merlaud bridge networking device",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-control-room-771df870.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/control-room",
+    "createdAt": "2026-10-09T13:37:37.793Z",
+    "lastUpdated": "2026-10-09T13:37:37.793Z",
+    "caption": "hand holding merlaud bridge networking device"
+  },
+  "components/nav/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/components-nav-wavdesk-logo-5791f41a.png",
+    "searchQuery": "colorful desk logo design letters",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-10-21T16:06:32.970Z",
+    "lastUpdated": "2026-10-21T16:06:32.970Z",
+    "uploadSources": {
+      "/airo-assets/uploads/components-nav-wavdesk-logo-5791f41a.png": "e3cd21cpcm_1792598778844_file_5-v5TWAH4t.png"
+    },
+    "uploadContentHash": "34b3eb5369d709772e82f2ac32f707c261ac21b676fa310afa0ba0347935b6c5",
+    "caption": "colorful desk logo design letters"
+  }
+}

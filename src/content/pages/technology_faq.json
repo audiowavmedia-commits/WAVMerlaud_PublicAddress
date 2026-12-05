@@ -1,0 +1,92 @@
+{
+  "heading": "Frequently Asked Questions",
+  "eyebrow": "Technical FAQ",
+  "intro": "Common questions from specifiers, M&E consultants, and integrators about the WAVMerlaud IP PA platform.",
+  "items": [
+    {
+      "id": "faq-1",
+      "question": "What is an IP Public Address system and how does it differ from a traditional PA system?",
+      "answer": "An IP Public Address system transports audio over standard Ethernet networks using IP multicast, rather than dedicated analogue cabling. WAVMerlaud eliminates proprietary audio wiring, enables centralised management of thousands of zones from a browser, and delivers sub-10ms latency across the entire estate. Traditional analogue PA systems require dedicated copper runs to every speaker zone and offer no remote diagnostics or real-time monitoring."
+    },
+    {
+      "id": "faq-2",
+      "question": "Is WAVMerlaud EN54-16 certified for voice alarm applications?",
+      "answer": "Yes. The WAVMerlaud management platform is certified to EN 54-16 for Voice Alarm Control and Indicating Equipment, including fault monitoring, priority override, and mandatory announcement routing. Merlaud loudspeaker endpoints are independently certified to EN 54-24 for loudspeakers used in voice alarm systems. The system also conforms to BS 5839-8 and IEC 60849 for emergency sound systems. Certification documentation is available on request."
+    },
+    {
+      "id": "faq-3",
+      "question": "How many zones can a single WAVMerlaud deployment support?",
+      "answer": "A single WAVMerlaud deployment scales from 10 zones in a small building to over 10,000 zones across a national estate — all managed from a single WAVMerlaud interface. The platform supports up to 256 simultaneous independent audio channels, enabling complex multi-zone, multi-source broadcast scenarios without additional hardware."
+    },
+    {
+      "id": "faq-4",
+      "question": "What network infrastructure does WAVMerlaud require?",
+      "answer": "WAVMerlaud runs over standard Ethernet infrastructure — no proprietary cabling or dedicated audio networks are required. The distribution layer uses IP multicast (IGMP) with DSCP/802.1p QoS tagging to prioritise audio traffic. PoE+ switches can power IP amplifiers and zone controllers directly, simplifying installation. A standard managed Ethernet switch supporting IGMP snooping is sufficient for most deployments."
+    },
+    {
+      "id": "faq-5",
+      "question": "What building systems can WAVMerlaud integrate with?",
+      "answer": "WAVMerlaud integrates natively with fire detection and alarm systems (FDAS), BMS platforms via BACnet, Modbus, KNX, and LonWorks, CCTV and access control systems, PABX and SIP telephony, AV control systems (Crestron, AMX, Control4, Extron), digital signage, and IoT sensors via MQTT and REST API. Hardware relay interfaces support dry-contact integration with virtually any third-party system."
+    },
+    {
+      "id": "faq-6",
+      "question": "What happens if the network fails — does the PA system keep working?",
+      "answer": "Yes. WAVMerlaud is designed for mission-critical resilience. The management layer uses active-active redundancy with automatic failover in under one second. Merlaud hardware endpoints include local autonomous operation capability, meaning zone controllers can continue broadcasting pre-loaded emergency messages independently if the network path to the management server is interrupted."
+    },
+    {
+      "id": "faq-7",
+      "question": "Which sectors does WAVMerlaud serve?",
+      "answer": "WAVMerlaud is deployed across transport hubs (airports, rail stations, metro systems), retail and commercial spaces (malls, supermarkets, offices), education campuses, stadia and arenas, and industrial and manufacturing facilities. The platform is equally suited to single-building installations and distributed national estates requiring centralised management."
+    },
+    {
+      "id": "faq-8",
+      "question": "How is WAVMerlaud managed and monitored?",
+      "answer": "The WAVMerlaud management platform is entirely browser-based — no client software installation is required. Operators access zone management, scheduling, live diagnostics, and full audit logs from any authorised device. SNMP network monitoring provides device health and fault reporting to existing network management systems. All events are timestamped and logged for compliance and maintenance records."
+    },
+    {
+      "id": "faq-9",
+      "question": "In what sense is WAVMerlaud an operating system rather than a PA system?",
+      "answer": "An operating system abstracts hardware, schedules tasks, manages permissions, and provides an application layer. WAVMerlaud does the same for audio: Merlaud hardware is the endpoint layer, the IP network is the transport, WAVMerlaud provides continuous supervision and a control plane, and applications — music, paging, emergency voice, and automated announcements — run on top without touching the wiring. You can add an application without recabling. That is what makes it an OS rather than a PA system."
+    },
+    {
+      "id": "faq-10",
+      "question": "How does WAVMerlaud line supervision differ from end-of-line monitoring in a conventional EN54 system?",
+      "answer": "Conventional EN54 end-of-line monitoring detects an open circuit at the far end of a speaker loop — it confirms the loop is intact, but cannot locate a fault within the loop or identify which speaker has failed. WAVMerlaud supervises each loudspeaker circuit continuously and in service, classifying faults as open circuit, short circuit, impedance deviation, or endpoint unreachable, and locating them to the zone or circuit. This means a failed speaker is identified and reported before a test broadcast — and before a fire officer asks."
+    },
+    {
+      "id": "faq-11",
+      "question": "Can music applications interfere with emergency voice?",
+      "answer": "No. Emergency voice pre-empts all other applications by design. The priority architecture is deterministic: an EN54-triggered evacuation message immediately overrides music and any other scheduled or live content across the affected zones. The priority hierarchy beneath emergency is configurable — for example, live paging can be set to override background music but not emergency voice. The audit log records every override event with a timestamp."
+    },
+    {
+      "id": "faq-12",
+      "question": "What happens to the audio estate if the WAVMerlaud control plane is unreachable?",
+      "answer": "Merlaud hardware endpoints are designed for local autonomous operation. If the WAVMerlaud control plane becomes unreachable — due to a network fault, server maintenance, or any other cause — zone controllers continue to operate using locally stored schedules and pre-loaded emergency messages. The system does not go silent when the management layer is unavailable. When WAVMerlaud reconnects, it resynchronises the estate and logs the period of disconnection."
+    },
+    {
+      "id": "faq-13",
+      "question": "How does WAVMerlaud handle a building with existing 100V line speaker infrastructure?",
+      "answer": "Merlaud produces bridge devices that connect existing 100V line speaker circuits to the IP network. This means a building with legacy analogue cabling can be brought under WAVMerlaud management without replacing the speaker wiring — the existing 100V circuits become supervised IP zones. The bridge device reports the health of the connected 100V circuit back to WAVMerlaud, giving the same continuous supervision as a native IP endpoint. This is the most common migration path for buildings upgrading from conventional PA."
+    },
+    {
+      "id": "faq-14",
+      "question": "What does a WAVMerlaud site assessment involve, and what do we receive at the end?",
+      "answer": "A WAVMerlaud site assessment is carried out by a qualified audio network engineer. The engineer surveys the acoustic environment, tests the existing cabling and loudspeakers, maps the building zones, and identifies any life-safety compliance requirements. At the end of the assessment you receive a written zone plan showing what existing infrastructure can be retained, what needs to be replaced, and a recommended WAVMerlaud configuration. The assessment is free and carries no obligation to proceed."
+    },
+    {
+      "id": "faq-16",
+      "question": "What is the relationship between the WAVMerlaud software platform and the Merlaud hardware?",
+      "answer": "WAVMerlaud is the software platform — the Audio OS layer that manages zones, supervises endpoints, routes priorities, and provides the browser-based control interface. The complete system combines WAVMerlaud software running on Merlaud hardware (amplifiers, loudspeakers, zone controllers, and bridge devices), sold and supported as a unified product. When you specify WAVMerlaud, you are specifying both the software and the hardware that it was designed to run on."
+    },
+    {
+      "id": "faq-17",
+      "question": "How does WAVMerlaud handle multi-zone emergency routing — which zones receive the evacuation message?",
+      "answer": "WAVMerlaud uses a zone group model for emergency routing. When a fire panel trigger is received — via dry-contact relay, BACnet, Modbus, or direct API — WAVMerlaud maps the trigger source to a pre-configured emergency zone group. That group defines exactly which zones receive the evacuation message, which receive an alert-only message, and which are unaffected. A basement fire can simultaneously broadcast full evacuation to the basement and service corridors, an alert message to adjacent floors, and leave remote wings on normal audio — all from a single trigger event, with no operator intervention required."
+    },
+    {
+      "id": "faq-18",
+      "question": "What happens if a zone controller loses network connectivity during an emergency?",
+      "answer": "Merlaud zone controllers are designed for autonomous operation. Each controller stores pre-loaded emergency messages locally. If the network path to the WAVMerlaud management server is interrupted during an emergency — or at any other time — the controller continues to broadcast its locally stored emergency message independently. The building does not go silent because the management server is unreachable. When connectivity is restored, WAVMerlaud resynchronises the estate and logs the period of disconnection with a full event record."
+    }
+  ]
+}

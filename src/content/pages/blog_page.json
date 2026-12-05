@@ -1,0 +1,10 @@
+{
+  "hero": {
+    "eyebrow": "Technical Blog",
+    "title": "IP PA Insights",
+    "subtitle": "Technical guides, compliance deep-dives, and engineering perspectives on IP public address systems for transport, education, and critical infrastructure."
+  },
+  "emptyState": "No posts published yet — check back soon.",
+  "filterLabel": "Filter by category",
+  "tagsLabel": "Tags:"
+}

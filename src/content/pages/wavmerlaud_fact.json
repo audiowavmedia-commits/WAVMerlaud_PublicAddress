@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "WAVMerlaud — IP Audio OS for Commercial & Industrial Buildings",
+    "description": "WAVMerlaud is an EN54-16 certified IP Public Address and Voice Alarm platform. Deployed at Changi Airport T3, SNCF, RATP, and PT Kereta Api Indonesia. Manages 10 to 10,000+ zones from one browser-based dashboard."
+  },
+  "intro": {
+    "heading": "WAVMerlaud",
+    "subheading": "IP Audio Operating System for Commercial and Industrial Buildings",
+    "body": "WAVMerlaud is an IP-native Audio Operating System (Audio OS) that manages every audio function in a commercial or industrial building — background music, scheduled announcements, live paging, and EN54-16 certified emergency voice alarm — across a single IP network, from a single browser-based dashboard. It is built on WAVHub network management software and Merlaud precision IP hardware, combining over 100 years of audio engineering heritage with modern IP networking."
+  },
+  "what_it_is": {
+    "heading": "What WAVMerlaud is",
+    "body": "WAVMerlaud is not a traditional PA amplifier or a standalone voice alarm panel. It is a managed audio estate platform: a software layer that supervises every speaker endpoint continuously, reports faults in real time, and enforces a hardware-level priority stack that places EN54-16 emergency voice above all other audio sources. A single WAVMerlaud deployment scales from 10 zones in a small building to over 10,000 zones across a national estate, all managed from one interface."
+  },
+  "certifications": {
+    "heading": "Certifications and Standards",
+    "items": [
+      {
+        "id": "c1",
+        "standard": "EN 54-16",
+        "scope": "Voice Alarm Control and Indicating Equipment (VACIE)",
+        "notes": "WAVMerlaud management platform certified to this European standard for fire detection and voice alarm systems."
+      },
+      {
+        "id": "c2",
+        "standard": "EN 54-24",
+        "scope": "Loudspeakers for voice alarm systems",
+        "notes": "Merlaud hardware endpoints independently certified."
+      },
+      {
+        "id": "c3",
+        "standard": "BS 5839-8",
+        "scope": "Code of practice for voice alarm systems",
+        "notes": "UK standard for the design, installation, commissioning, and maintenance of voice alarm systems."
+      },
+      {
+        "id": "c4",
+        "standard": "IEC 60849",
+        "scope": "Sound systems for emergency purposes",
+        "notes": "International standard for emergency sound systems in public buildings."
+      },
+      {
+        "id": "c5",
+        "standard": "BS 8524",
+        "scope": "Crowd management voice alarm",
+        "notes": "For stadia and high-capacity venues requiring intelligible emergency voice under crowd noise conditions."
+      }
+    ]
+  },
+  "technical": {
+    "heading": "Technical Specifications",
+    "items": [
+      {
+        "id": "t1",
+        "label": "Audio latency",
+        "value": "Sub-10ms end-to-end across all zones"
+      },
+      {
+        "id": "t2",
+        "label": "Failover time",
+        "value": "Under 1 second, active-active redundancy, no manual intervention"
+      },
+      {
+        "id": "t3",
+        "label": "Zone capacity",
+        "value": "10 to 10,000+ zones on a single platform instance"
+      },
+      {
+        "id": "t4",
+        "label": "Simultaneous channels",
+        "value": "256 independent audio channels"
+      },
+      {
+        "id": "t5",
+        "label": "Network transport",
+        "value": "IP multicast (IGMP) with DSCP/802.1p QoS on standard managed Ethernet switches"
+      },
+      {
+        "id": "t6",
+        "label": "Line supervision",
+        "value": "Continuous per-speaker: open circuit, short circuit, and impedance faults reported in real time"
+      },
+      {
+        "id": "t7",
+        "label": "Management interface",
+        "value": "Browser-based — no client software installation required"
+      },
+      {
+        "id": "t8",
+        "label": "Hardware ratings",
+        "value": "ATEX and IP65+ rated endpoints for hazardous and industrial environments"
+      },
+      {
+        "id": "t9",
+        "label": "Integrations",
+        "value": "BACnet, Modbus, KNX, LonWorks, MQTT, REST API, SNMP, SIP/PABX, Crestron, AMX, Control4, Extron"
+      }
+    ]
+  },
+  "deployments": {
+    "heading": "Reference Deployments",
+    "items": [
+      {
+        "id": "d1",
+        "name": "Singapore Changi Airport Terminal 3",
+        "description": "Multi-zone IP PA and EN54-16 emergency voice across one of the world's busiest international airport terminals."
+      },
+      {
+        "id": "d2",
+        "name": "SNCF (French national rail)",
+        "description": "IP PA for rail station public address and passenger information across the French national rail network."
+      },
+      {
+        "id": "d3",
+        "name": "RATP (Paris public transport)",
+        "description": "IP PA for metro and transit network announcements across the Paris public transport operator network."
+      },
+      {
+        "id": "d4",
+        "name": "PT Kereta Api Indonesia",
+        "description": "IP PA for the Indonesian national rail network."
+      }
+    ]
+  },
+  "sectors": {
+    "heading": "Sectors",
+    "items": [
+      {
+        "id": "s1",
+        "name": "Transport",
+        "description": "Airports, rail stations, metro systems, transit hubs. EN54-16 certified emergency voice, FIDS integration, redundant routing."
+      },
+      {
+        "id": "s2",
+        "name": "Retail and Malls",
+        "description": "Shopping centres, retail parks, multi-tenancy commercial buildings. Tenancy zoning, scheduled messaging, fire panel interface."
+      },
+      {
+        "id": "s3",
+        "name": "Supermarkets and QSR",
+        "description": "Multi-site grocery and quick-service restaurant chains. Centralised scheduling across 200+ sites, staff paging, EN54-16 emergency voice."
+      },
+      {
+        "id": "s4",
+        "name": "Stadia and Venues",
+        "description": "Sports grounds, arenas, high-capacity event venues. BS 8524 crowd management compliance, STI >0.5 speech intelligibility."
+      },
+      {
+        "id": "s5",
+        "name": "Education and Healthcare",
+        "description": "Schools, universities, hospitals, clinical facilities. Bell scheduling, lockdown protocols, 100V line bridge for legacy infrastructure."
+      },
+      {
+        "id": "s6",
+        "name": "Industrial and Manufacturing",
+        "description": "Factories, warehouses, process facilities, hazardous areas. ATEX-rated endpoints, gas detection integration, BMS/SCADA integration."
+      }
+    ]
+  },
+  "company": {
+    "heading": "Company Background",
+    "body": "WAVMerlaud combines WAV (software and network management platform) with Merlaud (precision IP audio hardware manufacturer, founded 1923). The combined platform is designed for M&E consultants, building specifiers, facilities managers, and systems integrators who require a single, auditable, life-safety-grade audio estate platform. Enquiries: inquire@wav.global"
+  },
+  "cta": {
+    "heading": "Specification and enquiries",
+    "body": "WAVMerlaud engineers provide site assessments, acoustic modelling, and system design at no cost.",
+    "link": "Book a Site Assessment"
+  }
+}

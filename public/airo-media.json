@@ -1,0 +1,251 @@
+{
+  "pages/home/control-room": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-control-room-55e005fd.jpg",
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/be952c9c178000f7d40b3c8a59cd11ff.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-control-room-55e005fd.jpg",
+      "sourceBytes": 219083,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/hero-pa-installation": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/874492996",
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/network-infrastructure": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2222941399",
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-e4913b21.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-horizontal-e4913b21.png",
+    "naturalOrientation": "square"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-primary-e4913b21.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-primary-e4913b21.png",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-b1610b9e.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-vertical-b1610b9e.png",
+    "naturalOrientation": "vertical"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-1bc7cb26.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-favicon-1bc7cb26.png"
+  },
+  "pages/solutions/transport": {
+    "mediaType": "video",
+    "currentUrl": "https://blobby.wsimg.com/getty/videos/624565276",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/solutions/education": {
+    "mediaType": "video",
+    "currentUrl": "https://blobby.wsimg.com/getty/videos/1454347525",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/solutions/stadia": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2196751437",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/solutions/commercial": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2209753844",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/about/partnership": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/157307835",
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "uploads/hero-e3cd21cpcm-1789702367717-file-ayzqndunob": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/495558440"
+  },
+  "imported/image-1789703244925": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2280132471"
+  },
+  "imported/image-1789706907503": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276000543"
+  },
+  "imported/image-1789706969213": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2250658791"
+  },
+  "uploads/hero-e3cd21cpcm-1789702995665-file-4gevambfqw": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-b47cc218.jpg"
+  },
+  "blog/ip-pa-transport-hubs": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2241773705",
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    }
+  },
+  "imported/image-1789728492075": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-fe7bd37d.jpg"
+  },
+  "imported/image-1789728664745": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2238462671"
+  },
+  "imported/image-1790084355724": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2133221223"
+  },
+  "pages/solutions/retail": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/92277793",
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    }
+  },
+  "pages/solutions/supermarkets": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1627369321",
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    }
+  },
+  "pages/solutions/industrial": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1421461349",
+    "requestedSize": {
+      "width": 1200,
+      "height": 700,
+      "fit": "cover"
+    }
+  },
+  "imported/image-1790084601287": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2232438548"
+  },
+  "imported/image-1790084622141": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266999436"
+  },
+  "imported/image-1790084657008": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1415377998"
+  },
+  "uploads/hero-e3cd21cpcm-1790672406144-file-c-hqmvdkj9": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790672406144-file-c-hqmvdkj9-f3423949.jpg"
+  },
+  "pages/home/problem-engineer": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-problem-engineer-f3423949.jpg"
+  },
+  "imported/image-1790677357053": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702995665-file-4gevambfqw-fe7bd37d.jpg"
+  },
+  "uploads/hero-e3cd21cpcm-1790677712811-file-737aeyuhmq": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790677712811-file-737aeyuhmq-c81070a5.jpg"
+  },
+  "pages/spaces/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-spaces-hero-8d4a41ca.jpg"
+  },
+  "uploads/hero-e3cd21cpcm-1790678361326-file-wdwndgthof": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790678361326-file-wdwndgthof-8d4a41ca.jpg"
+  },
+  "imported/image-1790679995447": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/172672886"
+  },
+  "imported/image-1790680025775": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2190479033"
+  },
+  "imported/image-1790680080693": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289063399"
+  },
+  "imported/image-1790680234042": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1313742092"
+  },
+  "imported/image-1790837691667": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2239372581"
+  },
+  "uploads/hero-e3cd21cpcm-1790837685933-file-rvx8kjx4m3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1790837685933-file-rvx8kjx4m3-b47cc218.jpg"
+  },
+  "imported/image-1791551614490": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248249169"
+  },
+  "imported/image-1791552090181": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-e3cd21cpcm-1789702367717-file-ayzqndunob-559b7272.jpg"
+  },
+  "imported/image-1791553057793": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-control-room-771df870.jpg"
+  },
+  "components/nav/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/components-nav-wavdesk-logo-5791f41a.png"
+  }
+}

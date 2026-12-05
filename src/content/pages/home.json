@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "eyebrow": "The Audio Operating System for Commercial & Industrial Spaces",
+    "headline": "Every speaker in your building. One operating system.",
+    "headlineSub": "",
+    "body": "Music, paging, emergency voice and audio messages — running on one supervised network, controlled from one screen. WAVMerlaud knows the condition of every speaker line in your estate, and tells you before a zone goes quiet.",
+    "ctaPrimary": "Book a site assessment",
+    "ctaSecondary": "See how it works",
+    "stats": [
+      {
+        "id": "stat-1",
+        "value": "12,000",
+        "unit": "Speakers",
+        "label": "In a single deployment — Changi T3"
+      },
+      {
+        "id": "stat-2",
+        "value": "5",
+        "unit": "applications",
+        "label": "Music · paging · emergency · scheduling · automation"
+      },
+      {
+        "id": "stat-3",
+        "value": "Every",
+        "unit": "line",
+        "label": "Supervised, continuously"
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "The Platform",
+    "headline": "Five layers. One system.",
+    "body": "WAVMerlaud is built the way an operating system is built — hardware at the bottom, applications at the top, and a control layer that makes everything between them somebody else's problem."
+  },
+  "integration": {
+    "eyebrow": "Beyond audio",
+    "headline": "Your existing fire alarm and sensors become inputs to the OS.",
+    "body": "WAVMerlaud integrates the fire alarm panel, security systems and building sensors you already run into its IP ecosystem — turning their signals into data-driven public address, security and safety responses, zone by zone. No rip-and-replace: the systems you already trust become triggers for the audio OS.",
+    "ctaLabel": "See the full integration list"
+  },
+  "capabilities": {
+    "eyebrow": "Why it matters",
+    "headline": "Supervised lines. Certified emergency voice. Intelligent scheduling.",
+    "items": [
+      {
+        "id": "cap-1",
+        "number": "01",
+        "title": "Continuous line supervision",
+        "description": "Every speaker line is electrically supervised, continuously. Open circuits, shorts, impedance drift and offline endpoints are detected, located to the zone, and reported to the dashboard. You find out on a Tuesday morning, not during an evacuation."
+      },
+      {
+        "id": "cap-2",
+        "number": "02",
+        "title": "EN54-16 certified emergency voice",
+        "description": "When a fire panel triggers, WAVMerlaud routes EN54-16 certified evacuation voice to the correct zones within seconds — automatically, without operator intervention. Zone controllers store emergency messages locally: if the network fails mid-emergency, the building continues to broadcast. Every action is timestamped and written to the audit log."
+      },
+      {
+        "id": "cap-3",
+        "number": "03",
+        "title": "Zone-intelligent scheduling",
+        "description": "Audio processing is built in. Volume adjusts automatically to the time of day. Different messages play to different zones — the food court hears a safety notice, the car park hears an alert, the entrance hears nothing at all. The right audio, in the right place, without anyone managing it."
+      }
+    ]
+  },
+  "authority": {
+    "headline": "Merlaud Hardware at Changi Terminal 3. France's national rail. Indonesia's KAI.",
+    "body": "WAVMerlaud is not a new entrant. The hardware has been operating in the world's most demanding transport and commercial environments for decades. Merlaud supplied approximately 12,000 loudspeakers to Singapore Changi Airport Terminal 3. SNCF and RATP since 1947. PT Kereta Api Indonesia since 2018. These are not case studies — they are the engineering record that backs every specification we write.",
+    "cta": "Book a site assessment"
+  },
+  "sectors": {
+    "eyebrow": "Where it runs",
+    "headline": "Same operating system. Six very different buildings.",
+    "items": [
+      {
+        "id": "sec-1",
+        "name": "Retail & Malls",
+        "description": "Trading-hours music, tenant paging, and evacuation on one system."
+      },
+      {
+        "id": "sec-2",
+        "name": "Supermarkets & QSR",
+        "description": "Multi-site audio with per-store zones and a dead speaker report you can act on."
+      },
+      {
+        "id": "sec-3",
+        "name": "Transport",
+        "description": "Passenger information and emergency voice at terminal scale, synchronised across every platform."
+      },
+      {
+        "id": "sec-4",
+        "name": "Industrial",
+        "description": "Announcements that carry over plant noise, and alarms tied to gas, O₂ and flood sensors."
+      },
+      {
+        "id": "sec-5",
+        "name": "Education & Healthcare",
+        "description": "Zone-precise communication with life-safety compliance built in."
+      },
+      {
+        "id": "sec-6",
+        "name": "Offices & Mixed-Use",
+        "description": "Managed audio across floors and tenancies from a single interface."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": "Book a Free Site Assessment — WAVMerlaud",
+    "description": "Our engineers survey your site, test your existing speakers and cabling, and give you a written zone plan. No cost, no obligation."
+  },
+  "hero": {
+    "eyebrow": "Site Assessment",
+    "headline": "We'll tell you what your building already has.",
+    "body": "An engineer surveys your site, tests the existing cabling and loudspeakers, and gives you a written zone plan showing what can be kept, what has to be replaced, and what it would take to bring the estate under one system. No cost. No obligation."
+  },
+  "form": {
+    "heading": "Book a site assessment",
+    "subheading": "Free, no-obligation. One of our engineers will visit your site, assess the acoustic environment, and recommend the right WAVMerlaud configuration.",
+    "submitLabel": "Request my site assessment",
+    "submitNote": "An engineer will reply within one business day to arrange a date.",
+    "successHeading": "Request received.",
+    "successBody": "Thank you — a WAVMerlaud engineer will be in touch within one business day to confirm your site assessment."
+  },
+  "contact": {
+    "heading": "Other ways to reach us",
+    "email": "inquire@wav.global",
+    "phone": "",
+    "address": "WAVMerlaud\n118 Ulat\nSilang, Cavite\nPhilippines"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "title": "Free site assessment",
+      "body": "No cost, no obligation. Our engineers assess your site and design the right solution."
+    },
+    {
+      "id": "r2",
+      "title": "Response within 24 hours",
+      "body": "We confirm every enquiry within one business day — no waiting weeks for a quote."
+    },
+    {
+      "id": "r3",
+      "title": "Speak to an engineer",
+      "body": "We employ engineers, not salespeople. The person who answers your enquiry is the person who will design your system."
+    }
+  ],
+  "lightOffer": {
+    "heading": "Not ready for a site visit?",
+    "body": "Send us your floor plan or zone list and we'll come back with an indicative zone count and system outline. No visit required.",
+    "cta": "Send your floor plan"
+  }
+}

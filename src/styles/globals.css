@@ -1,0 +1,449 @@
+@import "./reposition-overrides.css";
+/* Google Fonts are loaded via <link rel="preload"> in index.html — not here.
+   A CSS @import blocks rendering until the stylesheet is fetched and parsed;
+   the preload approach lets the browser fetch fonts in parallel with CSS. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Respect user motion preferences — disables all CSS transitions/animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer base {
+  html {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    overflow-x: hidden;
+  }
+  :root {
+    /* Shadow tokens */
+    --shadow-black: 0 0% 0%;
+
+    /* Core Colors */
+    --background: 192 24% 4%;
+    --foreground: 0 0% 94%;
+    --card: 98 38% 6%;
+    --card-foreground: 0 0% 92%;
+    --popover: 192 24% 4%;
+    --popover-foreground: 0 0% 94%;
+    --primary: 85 54% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 89 56% 41%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 102 33% 8%;
+    --muted-foreground: 0 0% 62%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 160 84% 39%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 100%;
+    --border: 94 44% 13%;
+    --input: 94 44% 13%;
+    --ring: 85 54% 51%;
+
+    /* Extended Colors */
+    --chart-1: 85 54% 81%;
+    --chart-2: 86 55% 66%;
+    --chart-3: 85 54% 51%;
+    --chart-4: 85 54% 36%;
+    --chart-5: 85 54% 21%;
+
+    /* Sidebar Colors */
+    --sidebar: 102 33% 8%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 85 54% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 38 92% 50%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 94 44% 13%;
+    --sidebar-ring: 85 54% 51%;
+
+    /* Typography */
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: "Barlow", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: ui-serif, Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+
+    /* WAVMerlaud custom surfaces */
+    --dot-red: 0 72% 51%;
+    --dot-yellow: 38 92% 50%;
+    --dot-green: 142 71% 45%;
+    --surface-deeper: 100 20% 3%;
+    --surface-header-blur: 100 18% 4%;
+    --white-pure: 0 0% 100%;
+    /* Lime/amber glow helpers — replaces old teal tokens */
+    --teal-glow: 85 54% 51%;
+    --amber-glow: 38 92% 50%;
+
+    /* ── Layered grey depth system ──────────────────────────────────────
+       L0 (deepest)  #080C0D  — page base / hero floor
+       L1            #0F1412  — section base (slightly lifted)
+       L2            #141A18  — card / panel surface
+       L3            #1C2420  — raised card / inset panel
+       L4            #232D29  — hover / active state
+       L5 (lightest) #2C3733  — chip / badge / divider
+       Grey text scale: dim → mid → bright
+    ──────────────────────────────────────────────────────────────────── */
+    --surface-l0: 192 24% 4%;       /* #080C0D — deepest floor */
+    --surface-l1: 160 14% 8%;       /* #111816 — section base */
+    --surface-l2: 155 12% 11%;      /* #181F1D — card surface */
+    --surface-l3: 152 11% 14%;      /* #1E2724 — raised card */
+    --surface-l4: 150 10% 17%;      /* #252E2B — hover state */
+    --surface-l5: 148 9% 21%;       /* #2E3835 — chip / badge */
+
+    /* Filipino Christmas parol colours — traditional hand-made lantern hues */
+    --parol-red:    0 74% 57%;
+    --parol-orange: 27 89% 67%;
+    --parol-yellow: 43 74% 74%;
+    --parol-teal:   174 57% 37%;
+    --parol-green:  152 54% 57%;
+    --parol-gold:   40 56% 55%;
+
+    --grey-dim: 0 0% 38%;           /* #616161 — very muted text */
+    --grey-mid: 0 0% 55%;           /* #8C8C8C — secondary text */
+    --grey-bright: 0 0% 72%;        /* #B8B8B8 — body text */
+    --grey-high: 0 0% 88%;          /* #E0E0E0 — near-white text */
+
+    /* Depth shadows — stronger than the default set for dark surfaces */
+    --shadow-depth-sm: 0 2px 8px hsl(0 0% 0% / 0.35), 0 1px 3px hsl(0 0% 0% / 0.25);
+    --shadow-depth-md: 0 4px 16px hsl(0 0% 0% / 0.45), 0 2px 6px hsl(0 0% 0% / 0.30);
+    --shadow-depth-lg: 0 8px 32px hsl(0 0% 0% / 0.55), 0 4px 12px hsl(0 0% 0% / 0.35);
+    --shadow-depth-xl: 0 16px 48px hsl(0 0% 0% / 0.65), 0 6px 20px hsl(0 0% 0% / 0.40);
+    --shadow-hero-mobile: 0 8px 40px hsl(var(--primary) / 0.15), 0 2px 12px hsl(var(--surface-deeper) / 0.80);
+
+    /* Inset shadow for recessed panels */
+    --shadow-inset: inset 0 1px 4px hsl(0 0% 0% / 0.40), inset 0 0 0 1px hsl(0 0% 0% / 0.20);
+
+    /* ── Opal-style 3D depth & glow system ─────────────────────────────────
+       TECHNIQUE ANALYSIS (opalspend.com):
+       1. Card fill is near-invisible: rgba(white, 0.03–0.04) — depth comes from shadow, not fill
+       2. Border: 1px solid rgba(white, 0.08) — subtle plane definition
+       3. Top-edge highlight: 1px brighter gradient — simulates light hitting the top face
+       4. Outer glow: tight 1px brand-colour ring (10–15%) + large black drop (20–60px)
+       5. Hover: ring brightens to 25–30% + diffuse brand spread (0 0 30px at 15%)
+       6. Spotlights: very large asymmetric ellipses, offset, low opacity (6–12%)
+       7. Mockup tilt: perspective(1000px) rotateX(6deg) rotateY(-8deg) — more aggressive
+       8. Ambient glow behind mockup: large radial BELOW and behind the card
+    ──────────────────────────────────────────────────────────────────────── */
+
+    /* Floating card shadow — near-invisible fill + tight glow ring + deep black drop */
+    --shadow-card-float: 0 0 0 1px hsl(var(--primary) / 0.12),
+                         0 1px 0 0 hsl(var(--white) / 0.08),
+                         0 8px 24px hsl(var(--black) / 0.60),
+                         0 20px 60px hsl(var(--black) / 0.40);
+
+    /* Accent card variant — amber glow ring */
+    --shadow-card-float-accent: 0 0 0 1px hsl(var(--accent) / 0.14),
+                                0 1px 0 0 hsl(var(--white) / 0.08),
+                                0 8px 24px hsl(var(--black) / 0.60),
+                                0 20px 60px hsl(var(--black) / 0.40);
+
+    /* Hover lift — ring brightens + diffuse brand spread */
+    --shadow-card-hover: 0 0 0 1px hsl(var(--primary) / 0.30),
+                         0 0 30px hsl(var(--primary) / 0.14),
+                         0 12px 40px hsl(var(--black) / 0.65),
+                         0 28px 80px hsl(var(--black) / 0.45);
+
+    /* Accent hover */
+    --shadow-card-hover-accent: 0 0 0 1px hsl(var(--accent) / 0.34),
+                                0 0 30px hsl(var(--accent) / 0.14),
+                                0 12px 40px hsl(var(--black) / 0.65),
+                                0 28px 80px hsl(var(--black) / 0.45);
+
+    /* Section glow separator — luminous hairline, not a flat border */
+    --glow-separator: 0 -1px 0 0 hsl(var(--white) / 0.07),
+                      0 1px 0 0 hsl(var(--white) / 0.03);
+
+    /* Perspective tilt for UI mockup cards — more aggressive than before */
+    --transform-tilt: perspective(1000px) rotateX(6deg) rotateY(-8deg) scale(0.96);
+
+    /* Opal-style floating card with brand glow ring — for image mockup cards */
+    --shadow-card-glow-primary: 0 0 0 1px hsl(var(--primary) / 0.20),
+                                0 0 50px hsl(var(--primary) / 0.14),
+                                0 30px 80px hsl(var(--black) / 0.70),
+                                0 10px 30px hsl(var(--black) / 0.50);
+
+    /* Pure black / white overlay helpers for borders and highlights */
+    --black: 0 0% 0%;
+    --white: 0 0% 100%;
+
+    /* Border Radius */
+    --radius: 0.5rem;
+    /* Button radius: the kit's radiusButton is written here at install time;
+       the default matches shadcn `rounded-md` (calc(var(--radius) - 2px)) so a
+       kit without a button radius renders unchanged. Consumed by the Button
+       `cva` via `rounded-[var(--radius-button)]` (AIROBUILD-3249). */
+    --radius-button: calc(var(--radius) - 2px);
+
+    /* Spacing scale — every spacing utility takes these rungs: p-base, py-xxl,
+       mb-lg, gap-base, mt-xs. Retune the site's rhythm from here. */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-base: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --space-xxl: 4rem;
+    --space-xxxl: 6rem;
+
+    /* Content container width (max-w-content) */
+    --width-content: 72rem;
+
+    /* Shadows */
+    --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.20);
+    --shadow-xs: 0 1px 4px 0px hsl(0 0% 0% / 0.30);
+    --shadow-sm: 0 2px 6px 0px hsl(0 0% 0% / 0.35), 0 1px 2px -1px hsl(0 0% 0% / 0.25);
+    --shadow: 0 2px 8px 0px hsl(0 0% 0% / 0.40), 0 1px 3px -1px hsl(0 0% 0% / 0.30);
+    --shadow-md: 0 4px 12px 0px hsl(0 0% 0% / 0.45), 0 2px 4px -1px hsl(0 0% 0% / 0.30);
+    --shadow-lg: 0 8px 24px 0px hsl(0 0% 0% / 0.50), 0 4px 8px -1px hsl(0 0% 0% / 0.35);
+    --shadow-xl: 0 16px 40px 0px hsl(0 0% 0% / 0.55), 0 8px 16px -1px hsl(0 0% 0% / 0.40);
+    --shadow-2xl: 0 24px 64px 0px hsl(0 0% 0% / 0.65);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading) !important;
+  }
+}
+
+/* Shared long-form type scale (RUBICON-554). Single source of truth for
+   page titles and rich markdown content; anchored to the site heading range so
+   blog posts match the rest of the customer's site. */
+@layer components {
+  .page-title {
+    font-size: clamp(1.875rem, 2vw + 1rem, 2.25rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: normal;
+    color: hsl(var(--foreground));
+  }
+
+  .rich-text {
+    color: hsl(var(--muted-foreground));
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  /* Defensive: a stray body H1 renders one step below .page-title and is
+     visually distinct from the real page title above it. */
+  .rich-text h1 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h2 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h3 {
+    font-size: clamp(1.25rem, 1vw + 0.9rem, 1.5rem);
+    font-weight: 700;
+    color: hsl(var(--foreground));
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  .rich-text h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .rich-text p {
+    margin-bottom: 1.25rem;
+  }
+  .rich-text a {
+    color: hsl(var(--primary));
+    text-decoration: underline;
+  }
+  .rich-text ul,
+  .rich-text ol {
+    margin: 1.25rem 0;
+    padding-left: 1.5rem;
+  }
+  .rich-text ul { list-style: disc; }
+  .rich-text ol { list-style: decimal; }
+  .rich-text li { margin-bottom: 0.5rem; }
+  .rich-text blockquote {
+    border-left: 3px solid hsl(var(--primary));
+    padding-left: 1rem;
+    font-style: italic;
+    margin: 1.5rem 0;
+    color: hsl(var(--foreground));
+  }
+  .rich-text code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: hsl(var(--muted));
+    padding: 0.15rem 0.35rem;
+    border-radius: 0.25rem;
+  }
+  .rich-text pre {
+    background: hsl(var(--muted));
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .rich-text pre code {
+    background: transparent;
+    padding: 0;
+  }
+  .rich-text img {
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    height: auto;
+  }
+  .rich-text table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+  }
+  .rich-text th,
+  .rich-text td {
+    border: 1px solid hsl(var(--border));
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.2s;
+    animation-fill-mode: both;
+  }
+
+  .fade-in {
+    animation-name: fadeIn;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  /* ── Opal-style card hover transitions ──────────────────────────────────
+     Apply .card-float or .card-float-accent to any floating card.
+     The shadow transitions from the resting glow ring to the hover ring
+     purely in CSS — no JS required, no layout shift.
+  ──────────────────────────────────────────────────────────────────────── */
+  .card-float {
+    transition: box-shadow 0.22s ease, transform 0.22s ease;
+    box-shadow: var(--shadow-card-float);
+  }
+  .card-float:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-4px);
+  }
+
+  .card-float-accent {
+    transition: box-shadow 0.22s ease, transform 0.22s ease;
+    box-shadow: var(--shadow-card-float-accent);
+  }
+  .card-float-accent:hover {
+    box-shadow: var(--shadow-card-hover-accent);
+    transform: translateY(-4px);
+  }
+}
+
+/* Unless told otherwise, keep it for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Performance utilities ──────────────────────────────────────────────────
+   content-visibility: auto defers rendering of off-screen sections until
+   they approach the viewport — the single highest-impact CSS perf win for
+   long pages. contain-intrinsic-size prevents layout shift when the browser
+   skips the initial paint.
+   will-change: transform promotes animated elements to their own GPU layer
+   so the compositor can move them without triggering a repaint.
+   contain: strict on SVG-heavy components prevents their layout/paint from
+   affecting the rest of the document.
+──────────────────────────────────────────────────────────────────────────── */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 600px;
+}
+.cv-auto-sm {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 300px;
+}
+.will-change-transform {
+  will-change: transform;
+}
+.contain-strict {
+  contain: strict;
+}
+.contain-layout {
+  contain: layout;
+}
+/* GPU-promote elements that use CSS transform transitions */
+.card-float,
+.card-float-accent {
+  will-change: transform, box-shadow;
+}
+
+/* ── Filipino Christmas parol animations ────────────────────────────────────
+   parol-twinkle : fairy lights pulse in opacity (the glow breathes)
+   parol-float   : tiny particles drift upward and fade out
+   parol-sway    : parol lanterns sway gently on their string
+   All disabled under prefers-reduced-motion.
+──────────────────────────────────────────────────────────────────────────── */
+/* parol-snow: snowflakes drift downward and fade — subtle, slow, whisper-level */
+@keyframes parol-snow {
+  0%   { transform: translateY(-10px) translateX(0px);   opacity: 0;    }
+  8%   { opacity: 0.55; }
+  92%  { opacity: 0.35; }
+  100% { transform: translateY(100vh) translateX(18px);  opacity: 0;    }
+}
+
+/* parol-twinkle: opacity only, no scale — keeps the light strip from feeling busy */
+@keyframes parol-twinkle {
+  from { opacity: 0.28; }
+  to   { opacity: 0.62; }
+}
+/* parol-sway: micro-rotation for the footer lanterns */
+@keyframes parol-sway {
+  from { transform: rotate(-4deg); }
+  to   { transform: rotate(4deg);  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [style*="parol-twinkle"],
+  [style*="parol-sway"],
+  [style*="parol-snow"] {
+    animation: none !important;
+  }
+}
