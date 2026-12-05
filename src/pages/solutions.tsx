@@ -1,11 +1,11 @@
-import { Link, useLocation } from 'react-router';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import { Link } from 'react-router';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID, SITE_URL } from '@/lib/site-facts';
 import { motion, useInView } from 'motion/react';
 import { useRef, useState, useMemo } from 'react';
 import React from 'react';
 import { solutions } from 'virtual:content';
 
-const site = 'https://wavmerlaud.com';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -106,101 +106,43 @@ export default function SolutionsPage() {
   const heroInView = useInView(heroRef, { once: true });
   const sectorsInView = useInView(sectorsRef, { once: true, margin: '-80px' });
   const ctaInView = useInView(ctaRef, { once: true, margin: '-80px' });
-  const location = useLocation();
-  const isAlias = location.pathname === '/solutions';
-
-
-
-  // /solutions is a noindex alias of /spaces.
-  // When rendered at that URL, emit only the bare minimum head tags so the
-  // SEO checker sees a complete, self-consistent page at /solutions — but
-  // with noindex so crawlers never index it. All canonical SEO equity stays
-  // on /spaces.
-  const canonicalUrl = isAlias ? `${site}/solutions` : `${site}/spaces`;
-  const pageTitle = 'IP PA Systems for Airports, Rail, Retail & Industrial — WAVMerlaud';
-  const pageDesc = 'WAVMerlaud IP public address and EN54-16 voice alarm solutions for airports, rail stations, retail malls, supermarkets, stadia, industrial facilities, and commercial buildings.';
-  const ogImage = `${site}/og-image.png`;
-
   return (
     <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDesc} />
-        <link rel="canonical" href={canonicalUrl} />
-        {isAlias && <meta name="robots" content="noindex, follow" />}
-        <meta name="keywords" content="airport PA system, rail station public address, retail PA system, industrial PA system, stadium voice alarm, EN54-16 voice alarm sectors, IP PA solutions" />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={pageDesc} />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={canonicalUrl} />
-        <meta property="og:image" content={ogImage} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={pageTitle} />
-        <meta name="twitter:description" content={pageDesc} />
-        <meta name="twitter:image" content={ogImage} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'WebPage',
-              '@id': `${canonicalUrl}#webpage`,
-              name: pageTitle,
-              url: canonicalUrl,
-              description: pageDesc,
-              isPartOf: { '@id': `${site}/#website` },
-              about: { '@id': `${site}/#organization` },
-              datePublished: '2026-09-18',
-              dateModified: '2026-10-09',
-              speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] }
-            },
-            {
-              '@type': 'ItemList',
-              '@id': `${site}/spaces#sectors`,
-              name: 'WAVMerlaud IP PA Sector Solutions',
-              description: 'EN54-16 certified IP public address solutions for transport, retail, supermarkets, stadia, education, and industrial sectors.',
-              itemListElement: solutions.sectors.map((s, i) => ({
-                '@type': 'ListItem',
-                position: i + 1,
-                name: `${s.name} IP PA System`,
-                description: s.description,
-                url: `${site}/spaces#${s.slug}`,
+      <SeoHead
+        path="/spaces"
+        extraNodes={[
+          {
+            '@type': 'ItemList',
+            '@id': `${SITE_URL}/spaces#sectors`,
+            name: 'WAVMerlaud IP PA by type of space',
+            itemListElement: solutions.sectors.map((s, i) => ({
+              '@type': 'ListItem',
+              position: i + 1,
+              name: `${s.name} IP PA System`,
+              description: s.description,
+              url: `${SITE_URL}/spaces#${s.slug}`,
+            })),
+          },
+          {
+            '@type': 'Service',
+            '@id': `${SITE_URL}/spaces#service`,
+            name: 'WAVMerlaud IP Public Address System',
+            serviceType: 'IP public address and voice alarm system',
+            provider: { '@id': ORG_ID },
+            areaServed: 'Worldwide',
+            description:
+              'EN54-16 IP public address and voice alarm for commercial and industrial buildings: transport hubs, retail and malls, supermarkets, stadia, education and industrial sites.',
+            hasOfferCatalog: {
+              '@type': 'OfferCatalog',
+              name: 'IP PA by type of space',
+              itemListElement: solutions.sectors.map((s) => ({
+                '@type': 'Offer',
+                itemOffered: { '@type': 'Service', name: `${s.name} IP PA System`, description: s.description },
               })),
             },
-            {
-              '@type': 'Service',
-              '@id': `${site}/spaces#service`,
-              name: 'WAVMerlaud IP Public Address System',
-              serviceType: 'IP Public Address and Voice Alarm System',
-              provider: { '@id': `${site}/#organization` },
-              areaServed: 'Worldwide',
-              description: 'EN54-16 certified IP PA and voice alarm system for commercial and industrial buildings. Covers transport hubs, retail, stadia, education, healthcare, and industrial sectors.',
-              hasOfferCatalog: {
-                '@type': 'OfferCatalog',
-                name: 'IP PA Sector Solutions',
-                itemListElement: solutions.sectors.map((s) => ({
-                  '@type': 'Offer',
-                  itemOffered: {
-                    '@type': 'Service',
-                    name: `${s.name} IP PA System`,
-                    description: s.description
-                  }
-                }))
-              }
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-                { '@type': 'ListItem', position: 2, name: isAlias ? 'Solutions' : 'Spaces', item: canonicalUrl },
-              ],
-            }
-          ],
-        }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+          },
+        ]}
+      />
 
       <main className="overflow-x-hidden">
         {/* ── HERO ─────────────────────────────────────────────────────────── */}

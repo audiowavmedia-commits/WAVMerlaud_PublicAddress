@@ -16,7 +16,6 @@ import {
 import { loadIndexNowKey } from "./indexnow-key";
 import { isSystemHost } from "./seo-host";
 import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
-import { llmsTxtHandler } from "./llms-txt";
 import { rssHandler } from "./rss";
 
 export interface SsrRenderResult {
@@ -121,6 +120,22 @@ app.use("/airo-assets", (_req, res, next) => {
 	next();
 });
 app.use(createMediaAssetsMiddleware(() => process.cwd()));
+
+// Permanent redirects for URLs that changed. /solutions was a duplicate of
+// /spaces; /og-image.png was an SVG served under a .png name (social networks
+// ignore SVG share images), replaced by a real JPEG.
+const REDIRECTS: Record<string, string> = {
+	"/solutions": "/spaces",
+	"/og-image.png": "/og-image.jpg",
+};
+app.use((req, res, next) => {
+	const target = REDIRECTS[req.path.replace(/\/+$/, "") || "/"];
+	if (target && (req.method === "GET" || req.method === "HEAD")) {
+		res.redirect(301, target);
+		return;
+	}
+	next();
+});
 
 app.get("/robots.txt", (req, res) => {
 	if (isSystemHost(req)) {
@@ -239,6 +254,7 @@ app.get("/robots.txt", (req, res) => {
 		"",
 		`Sitemap: ${base}/sitemap.xml`,
 		`# AI identity brief: ${base}/llms.txt`,
+		`# Markdown content map: ${base}/sitemap.md`,
 		`# AI permissions: ${base}/ai.txt`,
 		"",
 	].join("\n");
@@ -296,7 +312,6 @@ app.get("/sitemap.xml", (req, res) => {
 	res.type("application/xml").set("Cache-Control", "public, max-age=60, must-revalidate").set("Vary", "Host").send(body);
 });
 
-app.get("/llms.txt", llmsTxtHandler);
 app.get("/feed.xml", rssHandler);
 
 // /ai.txt — Anthropic/DeepSeek AI permissions standard
@@ -402,14 +417,8 @@ app.get("/ai.txt", (req, res) => {
 	res.type("text/plain").set("Cache-Control", "public, max-age=3600, must-revalidate").set("Vary", "Host").send(body);
 });
 
-// Serve the OG image (SVG) at the .png path so social crawlers resolve it
-app.get("/og-image.png", (_req, res) => {
-  const base = dirname(fileURLToPath(import.meta.url));
-  const svgPath = import.meta.env.PROD
-    ? join(base, "client", "og-image.svg")
-    : join(base, "..", "public", "og-image.svg");
-  res.type("image/svg+xml").sendFile(svgPath);
-});
+// /llms.txt, /sitemap.md and the per-page .md files are generated at build
+// time (scripts/build-markdown.ts) and served from dist/client below.
 
 if (import.meta.env.PROD) {
 	const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -428,7 +437,21 @@ if (import.meta.env.PROD) {
 	app.use(
 		express.static(clientDir, {
 			index: false,
+			// /blog is a page and dist/client/blog holds Markdown files: never
+			// redirect a page URL to a trailing-slash directory URL.
+			redirect: false,
 			setHeaders(res, filePath) {
+				if (filePath.endsWith(".md")) {
+					res.set("Content-Type", "text/markdown; charset=utf-8");
+					const rel = filePath.slice(clientDir.length).replace(/\\/g, "/");
+					if (rel !== "/sitemap.md") {
+						const page = rel === "/index.md" ? "/" : rel.replace(/\.md$/, "");
+						res.set("Link", `<https://wavmerlaud.com${page}>; rel="canonical"`);
+					}
+					res.set("X-Content-Type-Options", "nosniff");
+				} else if (filePath.endsWith("/llms.txt")) {
+					res.set("Content-Type", "text/plain; charset=utf-8");
+				}
 				res.set(
 					"Cache-Control",
 					filePath.includes("/assets/")
@@ -577,9 +600,9 @@ if (import.meta.env.PROD) {
 			// crawlers drop them from the index over time; customer-attached
 			// hosts get a self-canonical link so search engines treat them
 			// as authoritative for the rendered content.
-			const seoHead = isSystemHost(req)
-				? `<meta name="robots" content="noindex,nofollow">`
-				: `<link rel="canonical" href="${escapeXml(`${req.protocol}://${req.hostname}${req.path}`)}">`;
+			// System URLs get a noindex meta so crawlers drop them. Real hosts
+			// get nothing extra: every page emits exactly one canonical itself.
+			const seoHead = isSystemHost(req) ? `<meta name="robots" content="noindex,nofollow">` : "";
 			// Function replacements disable String.replace's $-special sequences
 			// ($&, $', $`, $$) so user-authored titles / JSON-LD like
 			// "Save $& today" insert literally instead of being interpolated.

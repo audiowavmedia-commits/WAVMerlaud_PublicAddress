@@ -1,80 +1,38 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID } from '@/lib/site-facts';
 import { Link } from 'react-router';
 import { wavmerlaud_fact } from 'virtual:content';
 
 const site = 'https://wavmerlaud.com';
 const url = `${site}/about/wav-merlaud`;
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebPage',
-      '@id': `${url}#webpage`,
-      url,
-      name: wavmerlaud_fact.meta.title,
-      description: wavmerlaud_fact.meta.description,
-      isPartOf: { '@id': `${site}/#website` },
-      about: { '@id': `${site}/#organization` },
-      datePublished: '2026-09-23',
-      dateModified: '2026-09-23',
-    },
-    {
-      '@type': 'TechArticle',
-      '@id': `${url}#article`,
-      headline: wavmerlaud_fact.intro.heading,
-      description: wavmerlaud_fact.meta.description,
-      url,
-      isPartOf: { '@id': `${url}#webpage` },
-      author: { '@id': `${site}/#organization` },
-      publisher: { '@id': `${site}/#organization` },
-      about: [
-        { '@type': 'Thing', name: 'IP Public Address System' },
-        { '@type': 'Thing', name: 'EN54-16 Voice Alarm' },
-        { '@type': 'Thing', name: 'Audio Operating System' },
-        { '@type': 'Thing', name: 'Emergency Voice Alarm System' },
-        { '@type': 'Thing', name: 'PAVA System' },
-      ],
-      mentions: [
-        { '@type': 'Organization', name: 'Singapore Changi Airport', sameAs: 'https://www.changiairport.com/' },
-        { '@type': 'Organization', name: 'SNCF', sameAs: 'https://www.sncf.com/' },
-        { '@type': 'Organization', name: 'RATP', sameAs: 'https://www.ratp.fr/' },
-        { '@type': 'Organization', name: 'PT Kereta Api Indonesia' },
-      ],
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: 'About', item: `${site}/about` },
-        { '@type': 'ListItem', position: 3, name: 'WAVMerlaud', item: url },
-      ],
-    },
+const articleNode = {
+  '@type': 'TechArticle',
+  '@id': `${url}#article`,
+  headline: wavmerlaud_fact.intro.heading,
+  description: wavmerlaud_fact.meta.description,
+  url,
+  image: `${site}/og-image.jpg`,
+  mainEntityOfPage: { '@id': `${url}#webpage` },
+  author: { '@id': ORG_ID },
+  publisher: { '@id': ORG_ID },
+  about: [
+    { '@type': 'Thing', name: 'IP Public Address System' },
+    { '@type': 'Thing', name: 'EN54-16 Voice Alarm' },
+    { '@type': 'Thing', name: 'Audio Operating System' },
+    { '@type': 'Thing', name: 'PAVA System' },
+  ],
+  mentions: [
+    { '@type': 'Organization', name: 'Singapore Changi Airport', sameAs: 'https://www.changiairport.com/' },
+    { '@type': 'Organization', name: 'SNCF', sameAs: 'https://www.sncf.com/' },
+    { '@type': 'Organization', name: 'RATP', sameAs: 'https://www.ratp.fr/' },
+    { '@type': 'Organization', name: 'PT Kereta Api Indonesia' },
   ],
 };
 
 export default function WavMerlaudFactPage() {
   return (
     <>
-      <Helmet>
-        <title>{wavmerlaud_fact.meta.title}</title>
-        <meta name="description" content={wavmerlaud_fact.meta.description} />
-        <link rel="canonical" href={url} />
-        <meta property="og:title" content={wavmerlaud_fact.meta.title} />
-        <meta property="og:description" content={wavmerlaud_fact.meta.description} />
-        <meta property="og:url" content={url} />
-        <meta property="og:type" content="article" />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="WAVMerlaud — IP Public Address and Voice Alarm Platform Facts" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={wavmerlaud_fact.meta.title} />
-        <meta name="twitter:description" content={wavmerlaud_fact.meta.description} />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">{JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/about/wav-merlaud" parents={[{ name: 'About', path: '/about' }]} extraNodes={[articleNode]} />
 
       <main className="overflow-x-hidden" style={{ background: 'hsl(var(--background))' }}>
 

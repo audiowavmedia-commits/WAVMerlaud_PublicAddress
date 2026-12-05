@@ -1,22 +1,17 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import type { ReactNode } from 'react'
 
-const { sameAsConfig, siteMeta } = vi.hoisted(() => ({
-  sameAsConfig: { urls: ['https://www.linkedin.com/company/acme'] },
-  siteMeta: { name: 'Acme', summary: '' },
-}))
+vi.mock('./routes', async () => {
+  const { default: SeoHead } = await import('./components/SeoHead')
+  return {
+    routes: [
+      { path: '/', element: <><SeoHead path="/" /><main>Home</main></> },
+      { path: '*', element: <main>Not found</main> },
+    ],
+  }
+})
 
-vi.mock('./config/same-as.json', () => ({
-  default: sameAsConfig,
-}))
-
-vi.mock('./lib/site-meta', () => ({
-  siteMeta,
-}))
-
-vi.mock('./routes', () => ({
-  routes: [{ path: '/', element: <main>Home</main> }],
-}))
+vi.mock('./lib/blog', () => ({ getPostBySlug: () => null, getBlogPosts: () => [] }))
 
 vi.mock('./layouts/Website', () => ({
   default: ({ children }: { children: ReactNode }) => <>{children}</>,
@@ -28,35 +23,20 @@ vi.mock('./layouts/parts/Footer', () => ({ default: () => null }))
 import { render } from './entry-server'
 
 describe('entry-server', () => {
-  beforeEach(() => {
-    sameAsConfig.urls = ['https://www.linkedin.com/company/acme']
-    siteMeta.name = 'Acme'
-  })
-
-  it('emits homepage sameAs JSON-LD with the published origin', async () => {
-    const result = await render('/', 'https://published.example')
+  it('emits one canonical and one connected JSON-LD graph for a page', async () => {
+    const result = await render('/', 'https://wavmerlaud.com')
 
     expect(result.status).toBe(200)
-    expect(result.head).toContain('application/ld+json')
-    expect(result.head).toContain('https://published.example/#organization')
-    expect(result.head).toContain('https://www.linkedin.com/company/acme')
-    expect(result.head).not.toContain('http://ssr')
+    expect(result.head.match(/rel="canonical"/g)).toHaveLength(1)
+    expect(result.head).toContain('href="https://wavmerlaud.com/"')
+    expect(result.head.match(/application\/ld\+json/g)).toHaveLength(1)
+    expect(result.head).toContain('https://wavmerlaud.com/#organization')
+    expect(result.head).toContain('"FAQPage"')
   })
 
-  it('escapes a closing-script breakout in sameAs JSON-LD', async () => {
-    sameAsConfig.urls = ['https://example.com/</script><script>alert(1)</script>']
+  it('returns a real 404 status for unknown URLs', async () => {
+    const result = await render('/no-such-page', 'https://wavmerlaud.com')
 
-    const result = await render('/', 'https://published.example')
-
-    expect(result.head).toContain('\\u003c/script>')
-    expect(result.head).not.toContain('</script><script>alert(1)</script>')
-  })
-
-  it('uses the published hostname when the site name is empty', async () => {
-    siteMeta.name = '   '
-
-    const result = await render('/', 'https://published.example')
-
-    expect(result.head).toContain('"name":"published.example"')
+    expect(result.status).toBe(404)
   })
 })

@@ -7,7 +7,6 @@ export default function NotFoundPage() {
       <Helmet>
         <title>Page Not Found – WAVMerlaud</title>
         <meta name="description" content="The page you're looking for doesn't exist or has been moved." />
-        <link rel="canonical" href="https://wavmerlaud.com/404" />
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
       <div className="min-h-screen flex items-center justify-center" style={{ background: 'hsl(var(--background))' }}>

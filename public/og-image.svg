@@ -17,9 +17,9 @@
   <!-- Brand name -->
   <text x="110" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#F5F5F5" letter-spacing="-1">WAVMerlaud</text>
   <!-- Tagline -->
-  <text x="110" y="340" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="#8DC63F">IP Public Address Technology</text>
+  <text x="110" y="340" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="#8DC63F">Audio OS for Commercial &amp; Industrial Spaces</text>
   <!-- Descriptor -->
-  <text x="110" y="390" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#A0A0A0">Mission-critical PA systems · EN54 compliant · 10 to 10,000+ zones</text>
+  <text x="110" y="390" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#A0A0A0">IP public address and voice alarm · every speaker supervised · 10 to 10,000+ zones</text>
   <!-- Bottom line -->
   <rect x="80" y="460" width="1040" height="1" fill="#8DC63F" opacity="0.2"/>
   <text x="80" y="490" font-family="Arial, sans-serif" font-size="16" fill="#666">wavmerlaud.com</text>

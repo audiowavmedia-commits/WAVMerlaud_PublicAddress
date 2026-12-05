@@ -15,6 +15,7 @@ import RootLayout from './layouts/RootLayout';
 import Spinner from './components/Spinner';
 import { JsonLdSiteUrlProvider } from './lib/json-ld-site-url-context';
 import { routes } from './routes';
+import { getPostBySlug } from './lib/blog';
 
 export interface RenderResult {
   html: string;
@@ -110,6 +111,7 @@ export async function render(url: string, siteOrigin?: string): Promise<RenderRe
 
   // The catch-all route renders the 404 page; send a real 404 status with it.
   const lastMatch = context.matches[context.matches.length - 1];
-  const isNotFound = lastMatch?.route.path === '*';
+  const isMissingPost = lastMatch?.route.path === '/blog/:slug' && !getPostBySlug(lastMatch.params.slug ?? '');
+  const isNotFound = lastMatch?.route.path === '*' || isMissingPost;
   return { html, head, status: isNotFound ? 404 : (context.statusCode ?? 200) };
 }

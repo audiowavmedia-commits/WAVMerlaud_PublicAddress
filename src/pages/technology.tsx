@@ -1,88 +1,10 @@
 import { Link } from 'react-router';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import { platformNode } from '@/lib/site-facts';
 import { motion, useInView, useScroll, useTransform, AnimatePresence } from 'motion/react';
 import { useRef, useState, useEffect, useMemo, useCallback } from 'react';
 import { technology, technology_faq } from 'virtual:content';
 
-const site = 'https://wavmerlaud.com';
-const techUrl = `${site}/technology`;
-const techJsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebPage',
-      '@id': `${techUrl}#webpage`,
-      url: techUrl,
-      name: 'EN54-16 IP Public Address & Voice Alarm Technology — WAVMerlaud Audio OS',
-      description: 'Technical architecture of the WAVMerlaud Audio OS: EN54-16 certified voice alarm, continuous per-speaker line supervision, sub-10ms latency, IP multicast transport, and integration with BACnet, Modbus, KNX, and SIP.',
-      isPartOf: { '@id': `${site}/#website` },
-      about: { '@id': `${site}/#organization` },
-      datePublished: '2026-09-18',
-      dateModified: '2026-09-29',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2', '.tech-summary'] }
-    },
-    {
-      '@type': 'Product',
-      '@id': `${techUrl}#product`,
-      name: 'WAVMerlaud Audio OS',
-      description: 'EN54-16 and EN54-24 certified IP public address and voice alarm management platform. Manages 10 to 10,000+ zones from a single browser-based dashboard. Sub-10ms latency, continuous per-speaker line supervision, active-active failover under 1 second.',
-      brand: { '@id': `${site}/#organization` },
-      manufacturer: { '@id': `${site}/#organization` },
-      category: 'Public Address and Voice Alarm System',
-      url: techUrl,
-      additionalProperty: [
-        { '@type': 'PropertyValue', name: 'EN54-16 Certification', value: 'Voice Alarm Control and Indicating Equipment' },
-        { '@type': 'PropertyValue', name: 'EN54-24 Certification', value: 'Loudspeakers for Voice Alarm Systems' },
-        { '@type': 'PropertyValue', name: 'Audio Latency', value: 'Sub-10ms end-to-end' },
-        { '@type': 'PropertyValue', name: 'Failover Time', value: 'Under 1 second, active-active' },
-        { '@type': 'PropertyValue', name: 'Zone Capacity', value: '10 to 10,000+ zones' },
-        { '@type': 'PropertyValue', name: 'Audio Channels', value: '256 simultaneous independent channels' },
-        { '@type': 'PropertyValue', name: 'Transport Protocol', value: 'IP multicast (IGMP) with DSCP/802.1p QoS' },
-        { '@type': 'PropertyValue', name: 'Integrations', value: 'BACnet, Modbus, KNX, LonWorks, MQTT, REST API, SNMP, SIP/PABX, Crestron, AMX, Control4' },
-        { '@type': 'PropertyValue', name: 'Hardware Rating', value: 'ATEX and IP65+ for hazardous environments' }
-      ],
-      offers: { '@type': 'Offer', url: `${site}/contact`, description: 'Contact for specification and pricing' }
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${techUrl}#faq`,
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What does EN54-16 certification mean for a PA system?',
-          acceptedAnswer: { '@type': 'Answer', text: 'EN 54-16 is the European standard for Voice Alarm Control and Indicating Equipment (VACIE). A system certified to EN54-16 has been independently tested to confirm it can reliably initiate and manage emergency voice alarm broadcasts, maintain priority over all other audio sources, and provide fault monitoring and reporting. WAVMerlaud management software is certified to EN54-16.' }
-        },
-        {
-          '@type': 'Question',
-          name: 'How does WAVMerlaud supervise speaker lines?',
-          acceptedAnswer: { '@type': 'Answer', text: 'WAVMerlaud performs continuous per-speaker line supervision, detecting open circuit, short circuit, and impedance faults in real time — not at the next scheduled test broadcast. Faults are reported to the zone level, allowing maintenance teams to locate and resolve issues before they affect life-safety performance.' }
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the audio latency of the WAVMerlaud system?',
-          acceptedAnswer: { '@type': 'Answer', text: 'WAVMerlaud delivers sub-10ms end-to-end audio latency across all zones. This is achieved through IP multicast transport with DSCP/802.1p QoS prioritisation on standard managed Ethernet switches.' }
-        },
-        {
-          '@type': 'Question',
-          name: 'Does WAVMerlaud require proprietary network infrastructure?',
-          acceptedAnswer: { '@type': 'Answer', text: 'No. WAVMerlaud uses standard IP multicast (IGMP) transport and runs on any managed Ethernet switch that supports IGMP snooping and DSCP/802.1p QoS. No proprietary network hardware is required.' }
-        },
-        {
-          '@type': 'Question',
-          name: 'What building systems can WAVMerlaud integrate with?',
-          acceptedAnswer: { '@type': 'Answer', text: 'WAVMerlaud integrates natively with BACnet, Modbus, KNX, LonWorks, MQTT, REST API, SNMP, SIP/PABX, Crestron, AMX, and Control4. It can receive triggers from fire alarm panels, building management systems, access control, and industrial sensor systems.' }
-        }
-      ]
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: 'Technology', item: techUrl }
-      ]
-    }
-  ]
-};
 
 const fadeUp = {
   hidden: { opacity: 0, y: 32 },
@@ -686,38 +608,11 @@ export default function TechnologyPage() {
   
   return (
     <>
-      <Helmet>
-        <title>EN54-16 IP Public Address &amp; Voice Alarm Technology — WAVMerlaud Audio OS</title>
-        <meta name="description" content="WAVMerlaud Audio OS: EN54-16 and EN54-24 certified IP PA and voice alarm platform. Sub-10ms latency, continuous per-speaker supervision, 10–10,000+ zones, BACnet/Modbus/KNX integration. Technical architecture and specifications." />
-        <link rel="canonical" href={techUrl} />
-        <meta name="keywords" content="EN54-16 voice alarm system, IP public address system, VACIE certification, EN54-24 loudspeaker, PAVA system, voice alarm control equipment, IP PA architecture, BACnet PA integration, emergency voice alarm" />
-        <meta property="og:title" content="EN54-16 IP Public Address &amp; Voice Alarm Technology — WAVMerlaud Audio OS" />
-        <meta property="og:description" content="WAVMerlaud Audio OS: EN54-16 and EN54-24 certified IP PA and voice alarm platform. Sub-10ms latency, continuous per-speaker supervision, 10–10,000+ zones." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={techUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="WAVMerlaud Audio OS — EN54-16 IP PA and Voice Alarm Technology" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="EN54-16 IP Public Address &amp; Voice Alarm Technology — WAVMerlaud Audio OS" />
-        <meta name="twitter:description" content="WAVMerlaud Audio OS: EN54-16 and EN54-24 certified IP PA and voice alarm platform. Sub-10ms latency, continuous per-speaker supervision." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:image:alt" content="WAVMerlaud Audio OS — EN54-16 IP PA and Voice Alarm Technology" />
-        <script type="application/ld+json">{JSON.stringify(techJsonLd).replace(/</g, '\\u003c')}</script>
-        <script type="application/ld+json">{JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            '@id': `${techUrl}#faq-content`,
-            mainEntity: technology_faq.items.map((item) => ({
-              '@type': 'Question',
-              name: item.question,
-              acceptedAnswer: { '@type': 'Answer', text: item.answer }
-            }))
-          }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead
+        path="/technology"
+        faqs={technology_faq.items.map((item) => ({ q: item.question, a: item.answer }))}
+        extraNodes={[platformNode()]}
+      />
 
       <SubNav />
 

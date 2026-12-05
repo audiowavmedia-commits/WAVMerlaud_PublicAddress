@@ -1,10 +1,9 @@
 import React, { useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { motion, useInView } from 'motion/react';
 import { contact } from 'virtual:content';
 
-const site = 'https://wavmerlaud.com';
 
 type FormStatus = 'idle' | 'sending' | 'success' | 'error';
 
@@ -205,85 +204,10 @@ export default function ContactPage() {
     }
   }
 
-  const url = `${site}/contact`;
 
   return (
     <>
-      <Helmet>
-        <title>Book a Free IP PA Site Assessment — WAVMerlaud Contact</title>
-        <meta name="description" content="Book a free WAVMerlaud site assessment. Our engineers survey your site, test existing cabling and speakers, and deliver a zone plan and written report — no cost, no obligation. EN54-16 IP PA specialists." />
-        <link rel="canonical" href={url} />
-        <meta name="keywords" content="IP PA site assessment, voice alarm system consultation, EN54-16 PA system quote, WAVMerlaud contact, public address system design" />
-        <meta property="og:title" content="Book a Free IP PA Site Assessment — WAVMerlaud Contact" />
-        <meta property="og:description" content="Book a free WAVMerlaud site assessment. Our engineers survey your site, test existing cabling and speakers, and deliver a zone plan and written report — no cost, no obligation." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={url} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Book a Free IP PA Site Assessment — WAVMerlaud" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Book a Free IP PA Site Assessment — WAVMerlaud Contact" />
-        <meta name="twitter:description" content="Book a free WAVMerlaud site assessment. Our engineers survey your site, test existing cabling and speakers, and deliver a zone plan and written report." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'ContactPage',
-              '@id': `${url}#webpage`,
-              name: 'Book a Free IP PA Site Assessment — WAVMerlaud Contact',
-              url,
-              description: 'Book a free WAVMerlaud site assessment for IP public address and EN54-16 voice alarm system design.',
-              isPartOf: { '@id': `${site}/#website` },
-              about: { '@id': `${site}/#organization` },
-              datePublished: '2026-09-18',
-              dateModified: '2026-09-29',
-              speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] },
-              mainEntity: {
-                '@type': 'Organization',
-                '@id': `${site}/#organization`,
-                name: 'WAVMerlaud',
-                email: 'inquire@wav.global',
-                contactPoint: {
-                  '@type': 'ContactPoint',
-                  contactType: 'sales',
-                  email: 'inquire@wav.global',
-                  description: 'Book a site assessment or request a technical consultation for IP Public Address and EN54-16 voice alarm system design.',
-                  url,
-                  availableLanguage: ['English']
-                }
-              }
-            },
-            {
-              '@type': 'LocalBusiness',
-              '@id': `${site}/#localbusiness`,
-              name: 'WAVMerlaud',
-              description: 'EN54-16 certified IP public address and voice alarm system provider.',
-              url: site,
-              email: 'inquire@wav.global',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: '118 Ulat',
-                addressLocality: 'Silang',
-                addressRegion: 'Cavite',
-                addressCountry: 'PH'
-              },
-              areaServed: 'Worldwide',
-              priceRange: 'Contact for pricing'
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-                { '@type': 'ListItem', position: 2, name: 'Contact', item: url }
-              ]
-            }
-          ]
-        }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/contact" />
 
       <main>
         {/* ── HERO ─────────────────────────────────────────────────────────── */}
@@ -640,7 +564,7 @@ export default function ContactPage() {
 
                 {/* Back links */}
                 <div className="flex flex-col gap-2 pt-2">
-                  <Link to="/solutions"
+                  <Link to="/spaces"
                     className="inline-flex items-center gap-2 text-sm font-medium transition-colors duration-150"
                     style={{ color: 'hsl(var(--muted-foreground))' }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = 'hsl(var(--foreground))'; }}

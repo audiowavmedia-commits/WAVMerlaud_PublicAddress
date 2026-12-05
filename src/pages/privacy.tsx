@@ -1,36 +1,11 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 
-const site = 'https://wavmerlaud.com';
-const url = `${site}/privacy`;
 const title = 'Privacy Policy — WAVMerlaud';
 const description =
   'WAVMerlaud privacy policy: how we collect, use, and protect personal data submitted through wavmerlaud.com.';
 const LAST_UPDATED = '28 November 2026';
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebPage',
-      '@id': `${url}#webpage`,
-      url,
-      name: title,
-      description,
-      isPartOf: { '@id': `${site}/#website` },
-      about: { '@id': `${site}/#organization` },
-      datePublished: '2026-11-28',
-      dateModified: '2026-11-28',
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: 'Privacy Policy', item: url },
-      ],
-    },
-  ],
-};
 
 function Section({ title: t, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -54,28 +29,7 @@ function Section({ title: t, children }: { title: string; children: React.ReactN
 export default function PrivacyPage() {
   return (
     <>
-      <Helmet>
-        <title>{title}</title>
-        <meta name="description" content={description} />
-        <link rel="canonical" href={url} />
-        <meta name="robots" content="noindex, follow" />
-        <meta property="og:title" content={title} />
-        <meta property="og:description" content={description} />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={url} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={title} />
-        <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">
-          {JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/privacy" page={{ title, description }} />
 
       <main className="overflow-x-hidden" style={{ background: 'hsl(var(--background))' }}>
         {/* Header band */}

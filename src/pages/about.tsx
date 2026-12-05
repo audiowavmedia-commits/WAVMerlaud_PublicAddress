@@ -1,10 +1,9 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { motion, useInView } from 'motion/react';
 import { about } from 'virtual:content';
 
-const site = 'https://wavmerlaud.com';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -56,82 +55,10 @@ export default function AboutPage() {
   const ctaInView = useInView(ctaRef, { once: true, margin: '-80px' });
 
   const [activePartner, setActivePartner] = useState(0);
-  const url = `${site}/about`;
 
   return (
     <>
-      <Helmet>
-        <title>About WAVMerlaud — 100 Years of PA Engineering, EN54-16 Certified IP Audio OS</title>
-        <meta name="description" content="WAVMerlaud combines WAV software with Merlaud hardware (founded 1923, Bordeaux). EN54-16 and EN54-24 certified IP public address and voice alarm platform. Deployed at Changi Airport T3, SNCF, RATP, and PT Kereta Api Indonesia." />
-        <link rel="canonical" href={url} />
-        <meta name="keywords" content="WAVMerlaud about, Merlaud history, IP PA manufacturer, EN54-16 certified company, voice alarm system manufacturer, WAVHub, PA engineering heritage" />
-        <meta property="og:title" content="About WAVMerlaud — 100 Years of PA Engineering, EN54-16 Certified IP Audio OS" />
-        <meta property="og:description" content="WAVMerlaud combines WAV software with Merlaud hardware (founded 1923). EN54-16 and EN54-24 certified IP public address and voice alarm platform deployed at Changi Airport T3, SNCF, RATP." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={url} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="About WAVMerlaud — 100 Years of PA Engineering" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="About WAVMerlaud — 100 Years of PA Engineering, EN54-16 Certified IP Audio OS" />
-        <meta name="twitter:description" content="WAVMerlaud combines WAV software with Merlaud hardware (founded 1923). EN54-16 and EN54-24 certified IP public address and voice alarm platform." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">{JSON.stringify({
-            '@context': 'https://schema.org',
-            '@graph': [
-            {
-              '@type': 'AboutPage',
-              '@id': `${url}#webpage`,
-              url,
-              name: 'About WAVMerlaud — 100 Years of PA Engineering, EN54-16 Certified IP Audio OS',
-              description: 'WAVMerlaud combines WAV software with Merlaud hardware (founded 1923, Bordeaux). EN54-16 and EN54-24 certified IP public address and voice alarm platform.',
-              isPartOf: { '@id': `${site}/#website` },
-              about: { '@id': `${site}/#organization` },
-              datePublished: '2026-09-18',
-              dateModified: '2026-09-29',
-              speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] },
-              mainEntity: {
-                '@type': 'Organization',
-                '@id': `${site}/#organization`,
-                name: 'WAVMerlaud',
-                foundingDate: '2025',
-                description: 'WAVMerlaud delivers IP-native Public Address technology for mission-critical environments, built on 123 years of combined PA engineering experience.',
-                knowsAbout: [
-                  'IP Public Address Systems',
-                  'Voice Alarm and Emergency Evacuation',
-                  'EN54 Standards Compliance',
-                  'IP Audio Network Architecture',
-                  'Building Systems Integration'
-                ],
-                subOrganization: [
-                  {
-                    '@type': 'Organization',
-                    name: 'Merlaud',
-                    foundingDate: '1923',
-                    foundingLocation: { '@type': 'Place', name: 'Bordeaux, France' },
-                    description: 'Precision audio hardware manufacturer founded in 1923. Produces EN54-24 certified loudspeakers and amplifiers for public address and voice alarm systems.'
-                  },
-                  {
-                    '@type': 'Organization',
-                    name: 'WAV',
-                    description: 'Software and network management platform. Develops WAVHub, the browser-based management layer for the WAVMerlaud Audio OS.'
-                  }
-                ]
-              }
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-                { '@type': 'ListItem', position: 2, name: 'About', item: url }
-              ]
-            }
-          ]
-          }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/about" />
 
       <main className="overflow-x-hidden">
         {/* ── HERO ─────────────────────────────────────────────────────────── */}

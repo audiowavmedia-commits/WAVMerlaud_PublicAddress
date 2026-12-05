@@ -1,5 +1,6 @@
 import { useSearchParams } from 'react-router';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID, SITE_URL } from '@/lib/site-facts';
 import { blog_page } from 'virtual:content';
 import BlogGrid from '../components/blog/BlogGrid';
 import { getBlogPosts, getPostsByCategory, getPostsByTag, paginatePosts, getAllCategories, getAllTags } from '../lib/blog';
@@ -57,64 +58,26 @@ export default function BlogPage() {
   };
 
   return (
-    <div style={{ background: 'hsl(var(--surface-l0))' }}>
-      <Helmet>
-        <title>EN54-16 &amp; IP PA Technical Guides — WAVMerlaud Resources</title>
-        <meta name="description" content="Technical guides, EN54-16 voice alarm compliance deep-dives, IP PA vs traditional PA comparisons, and engineering perspectives on IP public address systems for airports, rail, retail, and industrial sites." />
-        <link rel="canonical" href="https://wavmerlaud.com/blog" />
-        <meta name="keywords" content="EN54-16 compliance guide, IP PA technical guide, voice alarm system guide, IP public address articles, PAVA system resources, PA system engineering" />
-        <meta property="og:title" content="EN54-16 &amp; IP PA Technical Guides — WAVMerlaud Resources" />
-        <meta property="og:description" content="Technical guides, EN54-16 voice alarm compliance deep-dives, IP PA vs traditional PA comparisons, and engineering perspectives on IP public address systems." />
-        <meta property="og:url" content="https://wavmerlaud.com/blog" />
-        <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://wavmerlaud.com/og-image.png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="og:site_name" content="WAVMerlaud" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="EN54-16 &amp; IP PA Technical Guides — WAVMerlaud Resources" />
-        <meta name="twitter:description" content="Technical guides, EN54-16 voice alarm compliance deep-dives, IP PA vs traditional PA comparisons, and engineering perspectives on IP public address systems." />
-        <meta name="twitter:image" content="https://wavmerlaud.com/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'Blog',
-              '@id': 'https://wavmerlaud.com/blog#blog',
-              name: 'WAVMerlaud IP PA Resources',
-              description: 'Technical guides, EN54-16 compliance deep-dives, IP PA vs traditional PA comparisons, and engineering perspectives on IP public address systems for airports, rail, retail, and industrial sites.',
-              url: 'https://wavmerlaud.com/blog',
-              publisher: { '@id': 'https://wavmerlaud.com/#organization' },
-              inLanguage: 'en',
-              isPartOf: { '@id': 'https://wavmerlaud.com/#website' },
-              about: [
-                { '@type': 'Thing', name: 'EN54-16 Voice Alarm Compliance' },
-                { '@type': 'Thing', name: 'IP Public Address Systems' },
-                { '@type': 'Thing', name: 'PAVA Systems' },
-                { '@type': 'Thing', name: 'Emergency Voice Alarm' }
-              ]
-            },
-            {
-              '@type': 'WebPage',
-              '@id': 'https://wavmerlaud.com/blog#webpage',
-              url: 'https://wavmerlaud.com/blog',
-              name: 'EN54-16 & IP PA Technical Guides — WAVMerlaud Resources',
-              isPartOf: { '@id': 'https://wavmerlaud.com/#website' },
-              about: { '@id': 'https://wavmerlaud.com/#organization' },
-              dateModified: '2026-09-29',
-              speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] }
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wavmerlaud.com/' },
-                { '@type': 'ListItem', position: 2, name: 'Resources', item: 'https://wavmerlaud.com/blog' }
-              ]
-            }
-          ]
-        }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+    <main style={{ background: 'hsl(var(--surface-l0))' }}>
+      <SeoHead
+        path="/blog"
+        extraNodes={[
+          {
+            '@type': 'Blog',
+            '@id': `${SITE_URL}/blog#blog`,
+            name: 'WAVMerlaud Resources',
+            url: `${SITE_URL}/blog`,
+            publisher: { '@id': ORG_ID },
+            mainEntityOfPage: { '@id': `${SITE_URL}/blog#webpage` },
+            blogPost: getBlogPosts().map((p) => ({
+              '@type': 'BlogPosting',
+              headline: p.title,
+              url: `${SITE_URL}/blog/${p.slug}`,
+              datePublished: p.publishedAt,
+            })),
+          },
+        ]}
+      />
       {/* Hero Section */}
       <div
         className="relative overflow-hidden"
@@ -259,6 +222,6 @@ export default function BlogPage() {
           </div>
         )}
       </div>
-    </div>
+    </main>
   );
 }

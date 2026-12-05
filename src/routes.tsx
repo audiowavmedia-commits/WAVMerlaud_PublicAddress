@@ -78,10 +78,6 @@ export const routes: RouteObject[] = [
     element: <Lazy><TechnologyPage /></Lazy>,
   },
   {
-    path: '/solutions',
-    element: <Lazy><SolutionsPage /></Lazy>,
-  },
-  {
     path: '/spaces',
     element: <Lazy><SolutionsPage /></Lazy>,
   },
@@ -99,20 +95,6 @@ export const routes: RouteObject[] = [
   },
   {
     path: '/blog/:slug',
-    element: <Lazy><BlogPostPage /></Lazy>,
-  },
-  // Explicit static routes for blog posts — required so the SEO scanner
-  // can resolve these paths (dynamic /blog/:slug is excluded from auto-sync).
-  {
-    path: '/blog/ip-pa-systems-transport-hubs',
-    element: <Lazy><BlogPostPage /></Lazy>,
-  },
-  {
-    path: '/blog/en54-16-voice-alarm-compliance-guide',
-    element: <Lazy><BlogPostPage /></Lazy>,
-  },
-  {
-    path: '/blog/ip-public-address-vs-traditional-pa',
     element: <Lazy><BlogPostPage /></Lazy>,
   },
   {
@@ -135,6 +117,6 @@ export const routes: RouteObject[] = [
 ];
 
 // Types for type-safe navigation
-export type Path = '/' | '/technology' | '/solutions' | '/about' | '/contact' | '/blog' | `/blog/${string}`;
+export type Path = '/' | '/technology' | '/spaces' | '/about' | '/contact' | '/blog' | `/blog/${string}`;
 
 export type Params = Record<string, string | undefined>;

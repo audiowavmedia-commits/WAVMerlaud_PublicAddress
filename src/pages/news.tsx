@@ -1,5 +1,6 @@
 import { news } from 'virtual:content';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import { business, ORG_ID } from '@/lib/site-facts';
 import { Link } from 'react-router';
 import { motion } from 'motion/react';
 
@@ -26,49 +27,25 @@ const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.08 } }
 export default function NewsPage() {
   return (
     <>
-      <Helmet>
-        <title>WAVHub and Merlaud partner on every WAVMerlaud installation — News</title>
-        <meta name="description" content="From 21 October 2026, every WAVMerlaud system in the Philippines is designed, verified, vetted and installed by certified Merlaud personnel." />
-        <link rel="canonical" href={CANONICAL} />
-        <meta name="keywords" content="WAVMerlaud installation, WAVHub Merlaud partnership, certified IP PA installation, EN54-16 certified installer, Philippines PA system" />
-        <meta property="og:title" content="WAVHub and Merlaud partner on every WAVMerlaud installation" />
-        <meta property="og:description" content="From 21 October 2026, every WAVMerlaud system in the Philippines is designed, verified, vetted and installed by certified Merlaud personnel." />
-        <meta property="og:type" content="article" />
-        <meta property="og:url" content={CANONICAL} />
-        <meta property="og:image" content="https://wavmerlaud.com/og-image.png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="WAVHub and Merlaud — Certified Installation Partnership" />
-        <meta property="og:locale" content="en_GB" />
-        <meta property="article:published_time" content="2026-10-21T00:00:00Z" />
-        <meta property="article:author" content="WAVMerlaud" />
-        <meta property="article:section" content="News" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="WAVHub and Merlaud partner on every WAVMerlaud installation" />
-        <meta name="twitter:description" content="From 21 October 2026, every WAVMerlaud system in the Philippines is designed, verified, vetted and installed by certified Merlaud personnel." />
-        <meta name="twitter:image" content="https://wavmerlaud.com/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify({
-            '@context': 'https://schema.org',
+      <SeoHead
+        path="/news"
+        page={{ datePublished: '2026-10-21' }}
+        extraNodes={[
+          {
             '@type': 'NewsArticle',
             '@id': `${CANONICAL}#article`,
             headline: 'WAVHub and Merlaud partner on every WAVMerlaud installation',
             datePublished: '2026-10-21',
             dateModified: '2026-10-21',
             url: CANONICAL,
-            publisher: {
-              '@type': 'Organization',
-              '@id': 'https://wavmerlaud.com/#organization',
-              name: 'WAVMerlaud'
-            },
-            author: {
-              '@type': 'Organization',
-              name: 'WAVHub Inc.',
-              url: 'https://wavhub.global/'
-            },
-            isPartOf: { '@id': 'https://wavmerlaud.com/#website' },
-            about: { '@id': 'https://wavmerlaud.com/#organization' }
-          }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+            image: business.image,
+            mainEntityOfPage: { '@id': `${CANONICAL}#webpage` },
+            publisher: { '@id': ORG_ID },
+            author: { '@type': 'Organization', name: 'WAVHub Inc.', url: 'https://wavhub.global/' },
+            about: { '@id': ORG_ID },
+          },
+        ]}
+      />
 
       <main className="overflow-x-hidden">
 
