@@ -25,6 +25,8 @@ export const business = {
     name: 'Merlaud',
     foundingDate: '1923',
     foundingLocation: 'Bordeaux, France',
+    /** Wording confirmed by the owner, 2026-12-06. */
+    status: 'exclusive partner and authorized distributor and integrator of Merlaud in the Philippines',
   },
   address: {
     street: '118 Ulat',

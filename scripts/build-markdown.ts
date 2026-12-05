@@ -223,7 +223,7 @@ async function main() {
     '## Business facts',
     '',
     `- Name: ${business.name} (${business.tagline})`,
-    `- Operated by: ${business.operator.name} (${business.operator.url}), in partnership with ${business.partner.name} (founded ${business.partner.foundingDate}, ${business.partner.foundingLocation})`,
+    `- Operated by: ${business.operator.name} (${business.operator.url}), the ${business.partner.status} (${business.partner.name} founded ${business.partner.foundingDate}, ${business.partner.foundingLocation})`,
     `- Address: ${business.address.display}`,
     `- Email: ${business.email}`,
     `- Website: ${SITE_URL}/`,
