@@ -145,7 +145,7 @@ export default function PrivacyPage() {
               </li>
             </ul>
             <p>
-              We do not use cookies for tracking or advertising. We do not use Google Analytics, Facebook Pixel, or any third-party behavioural tracking scripts. Standard server access logs (IP address, browser user-agent, requested URL, timestamp) may be retained for up to 30 days for security and operational purposes.
+              We do not use cookies for tracking or advertising. We do not use Google Analytics, Facebook Pixel, or any third-party behavioural tracking scripts. We count visits with self-hosted, cookie-free analytics that do not collect personal information. Standard server access logs (IP address, browser user-agent, requested URL, timestamp) may be retained for up to 30 days for security and operational purposes.
             </p>
           </Section>
 
@@ -214,7 +214,7 @@ export default function PrivacyPage() {
 
           <Section title="9. Third-party services">
             <p>
-              This website is hosted on infrastructure provided by GoDaddy Inc. Their privacy policy applies to hosting-level data processing. We do not embed third-party social media widgets, advertising networks, or analytics scripts that would independently collect your data.
+              This website is hosted on infrastructure provided by Railway Corp. and served through Cloudflare, Inc. Their privacy policies apply to hosting-level data processing. Form submissions are delivered to us by email. We do not embed third-party social media widgets, advertising networks, or analytics scripts that would independently collect your data.
             </p>
             <p>
               AI crawlers (GPTBot, ClaudeBot, PerplexityBot, and others) are permitted to index the public content of this site. No personal data submitted through forms is accessible to these crawlers.

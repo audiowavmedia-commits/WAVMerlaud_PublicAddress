@@ -1,5 +1,5 @@
 {
-  "name": "v8-app-template",
+  "name": "wavmerlaud-website",
   "version": "1.0.0",
   "type": "module",
   "imports": {
@@ -18,7 +18,8 @@
     "type-check": "if [ -f scripts/airo-typecheck.mjs ]; then node scripts/airo-typecheck.mjs; else npx tsc --noEmit --pretty false; fi",
     "format": "prettier --write \"src/**/*.{ts,tsx,json,md}\"",
     "clean": "rm -rf dist node_modules/.vite",
-    "reset": "npm run clean && npm install"
+    "reset": "npm run clean && npm install",
+    "start": "NODE_ENV=production node dist/server.bundle.mjs"
   },
   "dependencies": {
     "@dr.pogodin/react-helmet": "~3.1.1",
@@ -84,7 +85,8 @@
     "tailwind-merge": "^2.6.1",
     "vaul": "^1.1.2",
     "zod": "^4.6.7",
-    "zustand": "^5.0.2"
+    "zustand": "^5.0.2",
+    "nodemailer": "^7.0.13"
   },
   "devDependencies": {
     "@babel/core": "^7.29.6",
@@ -124,7 +126,8 @@
     "tsx": "^4.22.4",
     "typescript": "^5.7.2",
     "vite": "^6.4.5",
-    "vitest": "^4.1.12"
+    "vitest": "^4.1.12",
+    "@types/nodemailer": "^8.0.2"
   },
   "engines": {
     "node": ">=22.22.0"

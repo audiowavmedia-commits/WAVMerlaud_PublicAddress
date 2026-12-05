@@ -9,21 +9,45 @@ import ProdNotFoundPage from './pages/_404';
 
 const NotFoundPage = ProdNotFoundPage;
 
+// After a new version of the site is deployed, a visitor who still has the old
+// version open asks for page files that no longer exist. Instead of showing an
+// error, reload once so they get the current version of the page they wanted.
+const RELOAD_FLAG = 'wavmerlaud:reloaded-for-update';
+function loadPage<T>(importPage: () => Promise<T>): Promise<T> {
+  return importPage().then(
+    (mod) => {
+      if (typeof window !== 'undefined') {
+        window.sessionStorage?.removeItem(RELOAD_FLAG);
+        window.sessionStorage?.removeItem('wavmerlaud:stale-reload');
+      }
+      return mod;
+    },
+    (error) => {
+      if (typeof window !== 'undefined' && !window.sessionStorage?.getItem(RELOAD_FLAG)) {
+        window.sessionStorage?.setItem(RELOAD_FLAG, '1');
+        window.location.reload();
+        return new Promise<T>(() => {}); // keep the spinner until the reload lands
+      }
+      throw error;
+    },
+  );
+}
+
 // All pages are lazy — each ships in its own chunk so the initial JS bundle
 // only contains react-vendor + motion + the router. The SSR path renders
 // synchronously via renderToString so Suspense boundaries are never hit
 // server-side (the server imports pages directly via ssrLoadModule).
-const HomePage = lazy(() => import('./pages/index'));
-const TechnologyPage = lazy(() => import('./pages/technology'));
-const SolutionsPage = lazy(() => import('./pages/solutions'));
-const AboutPage = lazy(() => import('./pages/about'));
-const ContactPage = lazy(() => import('./pages/contact'));
-const BlogPage = lazy(() => import('./pages/Blog'));
-const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
-const WavMerlaudFactPage = lazy(() => import('./pages/WavMerlaudFact'));
-const NewsPage = lazy(() => import('./pages/news'));
-const PrivacyPage = lazy(() => import('./pages/privacy'));
-const TermsPage = lazy(() => import('./pages/terms'));
+const HomePage = lazy(() => loadPage(() => import('./pages/index')));
+const TechnologyPage = lazy(() => loadPage(() => import('./pages/technology')));
+const SolutionsPage = lazy(() => loadPage(() => import('./pages/solutions')));
+const AboutPage = lazy(() => loadPage(() => import('./pages/about')));
+const ContactPage = lazy(() => loadPage(() => import('./pages/contact')));
+const BlogPage = lazy(() => loadPage(() => import('./pages/Blog')));
+const BlogPostPage = lazy(() => loadPage(() => import('./pages/BlogPostPage')));
+const WavMerlaudFactPage = lazy(() => loadPage(() => import('./pages/WavMerlaudFact')));
+const NewsPage = lazy(() => loadPage(() => import('./pages/news')));
+const PrivacyPage = lazy(() => loadPage(() => import('./pages/privacy')));
+const TermsPage = lazy(() => loadPage(() => import('./pages/terms')));
 
 // Minimal fallback shown while a lazy page chunk loads on the client.
 // Keeps the header/footer visible (they're in RootLayout, outside Suspense).

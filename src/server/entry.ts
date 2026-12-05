@@ -15,6 +15,7 @@ import {
 } from "./adsense-manifest";
 import { loadIndexNowKey } from "./indexnow-key";
 import { isSystemHost } from "./seo-host";
+import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
 import { llmsTxtHandler } from "./llms-txt";
 import { rssHandler } from "./rss";
 
@@ -112,6 +113,14 @@ function escapeXml(s: string): string {
 	// eslint-disable-next-line security/detect-object-injection
 	return s.replace(/[&<>"']/g, (c) => XML_ESCAPE[c]!);
 }
+
+// Serve /airo-assets/* images and videos (previously served by GoDaddy Airo)
+// from airo-media.json and public/assets in the deployed app folder.
+app.use("/airo-assets", (_req, res, next) => {
+	res.set("Cache-Control", "public, max-age=86400");
+	next();
+});
+app.use(createMediaAssetsMiddleware(() => process.cwd()));
 
 app.get("/robots.txt", (req, res) => {
 	if (isSystemHost(req)) {
@@ -430,10 +439,29 @@ if (import.meta.env.PROD) {
 		}),
 	);
 
-	app.use((_req, res, next) => {
+	// A page file that no longer exists means the visitor's open tab is from an
+	// older version of the site. Answer with a tiny script that reloads the tab
+	// (once) so they land on the current version instead of seeing an error.
+	app.get(/^\/assets\/.+\.js$/, (_req, res) => {
+		res
+			.status(200)
+			.type("application/javascript")
+			.set("Cache-Control", "no-store")
+			.send(
+				"try{if(!sessionStorage.getItem('wavmerlaud:stale-reload')){sessionStorage.setItem('wavmerlaud:stale-reload','1');location.reload();}}catch(e){location.reload();}\nexport default function StaleVersion(){return null}\n",
+			);
+	});
+
+	app.use((req, res, next) => {
 		res.set("Cache-Control", "no-cache");
-		// Allow all search engines and AI crawlers to index and cache pages
-		res.set("X-Robots-Tag", "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1");
+		// Allow all search engines and AI crawlers to index and cache pages on
+		// the real domain; keep temporary hosting addresses out of search.
+		res.set(
+			"X-Robots-Tag",
+			isSystemHost(req)
+				? "noindex, nofollow"
+				: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+		);
 		// Security headers
 		res.set("X-Content-Type-Options", "nosniff");
 		res.set("X-Frame-Options", "SAMEORIGIN");

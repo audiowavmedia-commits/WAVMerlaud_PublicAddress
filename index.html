@@ -25,9 +25,6 @@
     <!-- DNS prefetch + preconnect for image CDN (eliminates first-image DNS lookup) -->
     <link rel="dns-prefetch" href="https://media.gettyimages.com" />
     <link rel="dns-prefetch" href="https://assets.gettyimages.com" />
-    <!-- Airo assets CDN — images are served from here; preconnect eliminates TLS handshake on first image -->
-    <link rel="preconnect" href="https://e3cd21cpcm.airo-assets.ai" crossorigin />
-    <link rel="dns-prefetch" href="https://e3cd21cpcm.airo-assets.ai" />
 
     <!-- Google Fonts: preconnect first, then preload the two font stylesheets.
          This replaces the render-blocking @import in globals.css — the browser
@@ -41,6 +38,8 @@
       <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@400;500;600;700&display=swap" />
     </noscript>
+    <!-- Umami analytics: cookie-free, self-hosted. Only records visits on the live domain. -->
+    <script defer src="https://umami-production-876a94c0.up.railway.app/script.js" data-website-id="UMAMI_WEBSITE_ID" data-domains="wavmerlaud.com,www.wavmerlaud.com"></script>
     <!--app-head-->
     <script src="/airo-video-slots.js"></script>
     <script src="/airo-logo-orientation.js"></script>
@@ -48,6 +47,5 @@
   <body class="fs-unmask-airo-app-builder">
     <div id="app" class="fs-unmask-airo-app-builder"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script src="/analytics.js"></script>
   </body>
 </html>

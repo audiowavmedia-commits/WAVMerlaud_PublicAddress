@@ -186,18 +186,22 @@ export default function ContactPage() {
         }),
       });
 
-      const json = await res.json();
+      const json = await res.json().catch(() => ({}));
       if (json.success) {
         setStatus('success');
         form.reset();
         setSector('');
         setProjectType('');
       } else {
-        throw new Error(json.error || 'Something went wrong.');
+        throw new Error(
+          res.status === 400 || res.status === 429
+            ? json.error
+            : 'Sorry, your request could not be sent right now. Please email us at inquire@wav.global.',
+        );
       }
     } catch (err) {
       setStatus('error');
-      setErrorMsg(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
+      setErrorMsg(err instanceof Error && err.message ? err.message : 'Sorry, your request could not be sent right now. Please email us at inquire@wav.global.');
     }
   }
 

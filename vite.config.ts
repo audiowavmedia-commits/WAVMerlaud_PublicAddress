@@ -1,7 +1,4 @@
-// This project was exported from Airo. These plugins only exist inside Airo and were
-// removed, but this file still references them: hmrGatePlugin.
-// Delete those references before running or building this project.
-import { defineConfig, type Plugin, type ViteDevServer, type UserConfig, type ConfigEnv, mergeConfig as mergeViteConfig } from "vite";
+import { defineConfig, type Plugin, type ViteDevServer, type UserConfig, type ConfigEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 import { existsSync, statSync } from "node:fs";
@@ -428,5 +425,5 @@ export default defineConfig(async ({ mode, isSsrBuild }: ConfigEnv): Promise<Use
       }
     }
   };
-  return mergeViteConfig(base, { plugins: [hmrGatePlugin()] });
+  return base;
 });

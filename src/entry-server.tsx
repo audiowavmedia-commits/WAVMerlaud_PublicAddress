@@ -1,5 +1,5 @@
 import { StrictMode, Suspense } from 'react';
-import { renderToString } from 'react-dom/server';
+import { prerenderToNodeStream } from 'react-dom/static';
 import { HelmetProvider } from '@dr.pogodin/react-helmet';
 import type { HelmetServerState } from '@dr.pogodin/react-helmet';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
@@ -79,7 +79,9 @@ export async function render(url: string, siteOrigin?: string): Promise<RenderRe
     },
   });
 
-  const html = renderToString(
+  // prerenderToNodeStream waits for every Suspense boundary (the lazy-loaded
+  // pages) to resolve, so each route ships its full HTML instead of a spinner.
+  const { prelude } = await prerenderToNodeStream(
     <StrictMode>
       <HelmetProvider context={helmetContext}>
         <QueryClientProvider client={queryClient}>
@@ -90,6 +92,9 @@ export async function render(url: string, siteOrigin?: string): Promise<RenderRe
       </HelmetProvider>
     </StrictMode>
   );
+  const chunks: Buffer[] = [];
+  for await (const chunk of prelude) chunks.push(Buffer.from(chunk));
+  const html = Buffer.concat(chunks).toString('utf-8');
 
   const h = helmetContext.helmet;
   const head = h
@@ -103,5 +108,8 @@ export async function render(url: string, siteOrigin?: string): Promise<RenderRe
         .join('\n')
     : '';
 
-  return { html, head, status: context.statusCode ?? 200 };
+  // The catch-all route renders the 404 page; send a real 404 status with it.
+  const lastMatch = context.matches[context.matches.length - 1];
+  const isNotFound = lastMatch?.route.path === '*';
+  return { html, head, status: isNotFound ? 404 : (context.statusCode ?? 200) };
 }
