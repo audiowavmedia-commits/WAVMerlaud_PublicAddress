@@ -10,8 +10,8 @@
     },
     {
       "id": "faq-2",
-      "question": "Is WAVMerlaud EN54-16 certified for voice alarm applications?",
-      "answer": "Yes. The WAVMerlaud management platform is certified to EN 54-16 for Voice Alarm Control and Indicating Equipment, including fault monitoring, priority override, and mandatory announcement routing. Merlaud loudspeaker endpoints are independently certified to EN 54-24 for loudspeakers used in voice alarm systems. The system also conforms to BS 5839-8 and IEC 60849 for emergency sound systems. Certification documentation is available on request."
+      "question": "Is WAVMerlaud EN54-16 compliant for voice alarm applications?",
+      "answer": "Yes. WAVMerlaud systems use Merlaud voice alarm control equipment certified to EN 54-16 for Voice Alarm Control and Indicating Equipment, including fault monitoring, priority override, and mandatory announcement routing. Merlaud loudspeaker endpoints are independently certified to EN 54-24 for loudspeakers used in voice alarm systems. The system also conforms to BS 5839-8 and IEC 60849 for emergency sound systems. Certification documentation is available on request."
     },
     {
       "id": "faq-3",

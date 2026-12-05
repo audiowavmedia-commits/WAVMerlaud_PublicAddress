@@ -337,7 +337,7 @@ export default function AboutPage() {
                 <div className="flex items-center gap-3 pb-4" style={{ borderBottom: '1px solid hsl(var(--primary) / 0.35)' }}>
                   <div className="w-2 h-2 rounded-full shrink-0" style={{ background: 'hsl(var(--primary))' }} />
                   <span className="text-xs font-bold tracking-widest uppercase" style={{ color: 'hsl(var(--primary))' }}>
-                    WAVMerlaud — 2003 onwards
+                    WAV &amp; WAVMerlaud
                   </span>
                 </div>
               </motion.div>

@@ -15,7 +15,7 @@ export const business = {
   alternateNames: ['WAV Merlaud', 'WAVMerlaud Audio OS'],
   tagline: 'The Audio OS for Commercial & Industrial Spaces',
   description:
-    'WAVMerlaud is the Audio OS for commercial and industrial spaces: an IP public address and EN54-16 voice alarm platform that supervises every speaker continuously, reports faults in real time, and manages 10 to 10,000+ zones from one browser dashboard. It combines WAVHub network management software with Merlaud IP audio hardware (Merlaud founded 1923 in Bordeaux, France).',
+    'WAVMerlaud is the Audio OS for commercial and industrial spaces: an IP public address and EN54-16 voice alarm platform that supervises every speaker continuously, reports faults in real time, and manages 10 to 10,000+ zones from one browser dashboard. It combines WAV IP audio software (since 2010) with Merlaud audio hardware (since 1923, Bordeaux, France), and carries Merlaud’s track record: about 12,000 loudspeakers at Singapore Changi Airport Terminal 3, SNCF and RATP in France, and Indonesia’s national rail network.',
   email: 'inquire@wav.global',
   operator: {
     name: 'WAVHub Inc.',

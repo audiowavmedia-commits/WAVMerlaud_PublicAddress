@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "WAVMerlaud — IP Audio OS for Commercial & Industrial Buildings",
-    "description": "WAVMerlaud is an EN54-16 certified IP Public Address and Voice Alarm platform. Deployed at Changi Airport T3, SNCF, RATP, and PT Kereta Api Indonesia. Manages 10 to 10,000+ zones from one browser-based dashboard."
+    "description": "WAVMerlaud is an IP public address and EN54-16 voice alarm platform built on Merlaud hardware, whose track record includes Changi Airport T3, SNCF, RATP and PT Kereta Api Indonesia."
   },
   "intro": {
     "heading": "WAVMerlaud",
     "subheading": "IP Audio Operating System for Commercial and Industrial Buildings",
-    "body": "WAVMerlaud is an IP-native Audio Operating System (Audio OS) that manages every audio function in a commercial or industrial building — background music, scheduled announcements, live paging, and EN54-16 certified emergency voice alarm — across a single IP network, from a single browser-based dashboard. It is built on WAVHub network management software and Merlaud precision IP hardware, combining over 100 years of audio engineering heritage with modern IP networking."
+    "body": "WAVMerlaud is an IP-native Audio Operating System (Audio OS) that manages every audio function in a commercial or industrial building — background music, scheduled announcements, live paging, and EN54-16 emergency voice alarm — across a single IP network, from a single browser-based dashboard. It is built on WAV IP audio software (since 2010) and Merlaud hardware (since 1923), and carries Merlaud's track record and engineering quality into every installation."
   },
   "what_it_is": {
     "heading": "What WAVMerlaud is",
@@ -19,13 +19,13 @@
         "id": "c1",
         "standard": "EN 54-16",
         "scope": "Voice Alarm Control and Indicating Equipment (VACIE)",
-        "notes": "WAVMerlaud management platform certified to this European standard for fire detection and voice alarm systems."
+        "notes": "Merlaud voice alarm control equipment used in WAVMerlaud systems is certified to this European standard for fire detection and voice alarm systems."
       },
       {
         "id": "c2",
         "standard": "EN 54-24",
         "scope": "Loudspeakers for voice alarm systems",
-        "notes": "Merlaud hardware endpoints independently certified."
+        "notes": "Merlaud loudspeakers used in WAVMerlaud systems are independently certified."
       },
       {
         "id": "c3",
@@ -98,27 +98,27 @@
     ]
   },
   "deployments": {
-    "heading": "Reference Deployments",
+    "heading": "Merlaud Track Record",
     "items": [
       {
         "id": "d1",
         "name": "Singapore Changi Airport Terminal 3",
-        "description": "Multi-zone IP PA and EN54-16 emergency voice across one of the world's busiest international airport terminals."
+        "description": "Merlaud supplied about 12,000 loudspeakers and amplifiers for the terminal-wide background music and paging system at one of the world's busiest airports (2008)."
       },
       {
         "id": "d2",
         "name": "SNCF (French national rail)",
-        "description": "IP PA for rail station public address and passenger information across the French national rail network."
+        "description": "Merlaud public address for stations and passenger information across the French national rail network, since 1947."
       },
       {
         "id": "d3",
         "name": "RATP (Paris public transport)",
-        "description": "IP PA for metro and transit network announcements across the Paris public transport operator network."
+        "description": "Merlaud public address for the Paris Metro and public transport network."
       },
       {
         "id": "d4",
         "name": "PT Kereta Api Indonesia",
-        "description": "IP PA for the Indonesian national rail network."
+        "description": "The first Merlaud IP public address deployment on Indonesia's national rail network, live since 2018."
       }
     ]
   },

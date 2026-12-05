@@ -265,7 +265,7 @@ app.get("/robots.txt", (req, res) => {
 const sitemapImageEntries: Record<string, Array<{ loc: string; title: string; caption?: string }>> = {
 	"/": [
 		{ loc: "/airo-assets/images/pages/home/hero-pa-installation", title: "Professional IP public address speaker installation — WAVMerlaud Audio OS", caption: "WAVMerlaud IP PA system installed in a large commercial building" },
-		{ loc: "/airo-assets/images/imported/image-1789703244925", title: "Singapore Changi Airport Terminal 3 — WAVMerlaud IP PA deployment (12,000 speakers)", caption: "Changi Airport T3 — one of WAVMerlaud's flagship reference deployments" },
+		{ loc: "/airo-assets/images/imported/image-1789703244925", title: "Singapore Changi Airport Terminal 3 — about 12,000 Merlaud loudspeakers", caption: "Changi Airport T3 — part of the Merlaud track record behind WAVMerlaud" },
 	],
 	"/technology": [
 		{ loc: "/airo-assets/images/pages/home/control-room", title: "Merlaud Bridge — analogue to IP audio converter for legacy PA integration", caption: "WAVMerlaud hardware: Merlaud Bridge network device" },
@@ -279,7 +279,7 @@ const sitemapImageEntries: Record<string, Array<{ loc: string; title: string; ca
 		{ loc: "/airo-assets/images/pages/about/partnership", title: "WAVHub and Merlaud partnership — 100 years of PA engineering heritage", caption: "Merlaud founded 1923 in Bordeaux, France. WAVMerlaud combines WAV software with Merlaud hardware." },
 	],
 	"/about/wav-merlaud": [
-		{ loc: "/airo-assets/images/imported/image-1789703244925", title: "Changi Airport T3 — WAVMerlaud reference deployment (12,000 loudspeakers)", caption: "Singapore Changi Airport Terminal 3 — WAVMerlaud flagship installation" },
+		{ loc: "/airo-assets/images/imported/image-1789703244925", title: "Changi Airport T3 — Merlaud loudspeakers (about 12,000)", caption: "Singapore Changi Airport Terminal 3 — Merlaud track record" },
 	],
 };
 

@@ -1,7 +1,7 @@
 {
   "name": "WAVMerlaud — Audio OS",
   "short_name": "WAVMerlaud",
-  "description": "EN54-16 certified IP public address and voice alarm platform for commercial and industrial spaces.",
+  "description": "IP public address and EN54-16 voice alarm platform for commercial and industrial spaces.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#080C0D",

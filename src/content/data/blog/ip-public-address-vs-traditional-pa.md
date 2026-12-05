@@ -137,7 +137,7 @@ IP PA systems like WAVMerlaud are designed from the ground up to meet EN54-16 re
 - Active-active redundancy exceeds the standard's minimum requirements
 - Immutable audit logging is a core platform feature
 
-WAVMerlaud is independently certified to EN54-16. Merlaud loudspeakers are certified to EN54-24. The combined platform is fully compliant.
+WAVMerlaud systems use Merlaud voice alarm control equipment certified to EN54-16 and Merlaud loudspeakers certified to EN54-24, so both halves are covered.
 
 **Verdict:** IP PA meets EN54-16 by design. Traditional PA requires retrofit work to achieve compliance.
 

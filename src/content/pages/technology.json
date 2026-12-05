@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "IP-Native, Supervised, and Built to Be Specified — WAVMerlaud Technology",
-    "description": "WAVMerlaud supervises every speaker line continuously. EN54-16 certified voice alarm, sub-10ms latency, 10,000+ zone management, and open API integration across standard Ethernet."
+    "description": "WAVMerlaud supervises every speaker line continuously. EN54-16 voice alarm, sub-10ms latency, 10,000+ zone management, and open API integration across standard Ethernet."
   },
   "hero": {
     "eyebrow": "The Platform",
@@ -175,7 +175,7 @@
         "id": "std-1",
         "code": "EN 54-16",
         "title": "Voice Alarm Control & Indicating Equipment",
-        "description": "WAVMerlaud is certified to EN 54-16 for Voice Alarm Control and Indicating Equipment. This covers fault monitoring, priority override, mandatory announcement routing, and the control logic required for compliant emergency voice systems. Certification documentation is available on request."
+        "description": "WAVMerlaud uses Merlaud voice alarm control equipment certified to EN 54-16 for Voice Alarm Control and Indicating Equipment. This covers fault monitoring, priority override, mandatory announcement routing, and the control logic required for compliant emergency voice systems. Certification documentation is available on request."
       },
       {
         "id": "std-2",

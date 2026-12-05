@@ -34,12 +34,12 @@ EN54-16 is not a design standard — it does not tell you how many zones to use 
 
 EN54-16 covers the control equipment. EN 54-24 covers the loudspeakers and amplifiers that deliver the audio. A fully compliant voice alarm system requires both:
 
-- **EN54-16 certified VACIE** — the management platform (WAVMerlaud Audio OS)
+- **EN54-16 certified VACIE** — Merlaud voice alarm control equipment, managed by the WAVMerlaud Audio OS
 - **EN54-24 certified loudspeakers** — the endpoint hardware (Merlaud)
 
 This is a common source of confusion. A system can use EN54-16 certified control equipment with non-certified loudspeakers, or vice versa. Neither configuration is compliant. Both halves must be independently certified.
 
-WAVMerlaud is certified to EN54-16. Merlaud loudspeakers and amplifiers are certified to EN54-24. The combined platform is fully compliant.
+WAVMerlaud systems use Merlaud voice alarm control equipment certified to EN54-16 and Merlaud loudspeakers certified to EN54-24, so both halves are covered.
 
 ## What EN54-16 Actually Requires
 

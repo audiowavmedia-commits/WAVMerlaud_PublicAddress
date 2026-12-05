@@ -43,18 +43,18 @@ export const pages: PageSeo[] = [
     title: 'WAVMerlaud | IP Public Address & EN54-16 Voice Alarm Audio OS',
     description:
       'IP public address and EN54-16 voice alarm for airports, rail, malls, supermarkets and industry. Every speaker supervised, 10 to 10,000+ zones, one dashboard.',
-    purpose: 'What WAVMerlaud is, who it is for, reference deployments, and how to book a free site assessment.',
+    purpose: 'What WAVMerlaud is, who it is for, the Merlaud track record behind it, and how to book a free site assessment.',
     indexable: true,
     dateModified: MODIFIED,
     priority: 1.0,
     faqs: [
       {
         q: 'What is WAVMerlaud?',
-        a: 'WAVMerlaud is an IP-native Audio Operating System (Audio OS) for commercial and industrial buildings. It manages background music, paging, automated announcements and EN54-16 certified emergency voice alarm over a single IP network, controlled from one browser-based dashboard. Rather than a traditional PA amplifier, it is a managed audio estate that supervises every speaker endpoint continuously.',
+        a: 'WAVMerlaud is an IP-native Audio Operating System (Audio OS) for commercial and industrial buildings. It manages background music, paging, automated announcements and EN54-16 emergency voice alarm over a single IP network, controlled from one browser-based dashboard. Rather than a traditional PA amplifier, it is a managed audio estate that supervises every speaker endpoint continuously.',
       },
       {
-        q: 'Is WAVMerlaud EN54-16 certified?',
-        a: 'Yes. WAVMerlaud is certified to EN 54-16 (Voice Alarm Control and Indicating Equipment), and Merlaud loudspeaker endpoints are certified to EN 54-24 (Loudspeakers for Voice Alarm Systems). The platform also follows BS 5839-8 and IEC 60849.',
+        q: 'Is WAVMerlaud EN54-16 compliant?',
+        a: 'WAVMerlaud systems are built on Merlaud voice alarm control equipment certified to EN 54-16 (Voice Alarm Control and Indicating Equipment) and Merlaud loudspeakers certified to EN 54-24 (Loudspeakers for Voice Alarm Systems), and are designed to BS 5839-8 and IEC 60849. Certification documentation is available on request.',
       },
       {
         q: 'What is the difference between an IP PA system and a traditional PA system?',
@@ -65,8 +65,8 @@ export const pages: PageSeo[] = [
         a: 'Airports and transport hubs, rail and metro stations, retail malls, supermarkets and QSR chains, stadia and arenas, industrial facilities and warehouses, hospitals, schools and universities, and commercial office and residential buildings.',
       },
       {
-        q: 'Where has WAVMerlaud technology been deployed?',
-        a: 'Reference deployments include Singapore Changi Airport Terminal 3 (about 12,000 speakers), the SNCF French national rail network, the RATP Paris public transport network, and PT Kereta Api Indonesia, whose first IP deployment was in 2018.',
+        q: 'What track record stands behind WAVMerlaud?',
+        a: 'Merlaud’s. WAVMerlaud is built on Merlaud hardware, and Merlaud has supplied about 12,000 loudspeakers to Singapore Changi Airport Terminal 3, public address for the SNCF French national rail network and the RATP Paris public transport network since 1947, and the first IP public address deployment on PT Kereta Api Indonesia’s national rail network in 2018. WAVMerlaud carries the same hardware, engineering quality and experience into every installation.',
       },
       {
         q: 'How many zones can WAVMerlaud manage?',
@@ -110,7 +110,7 @@ export const pages: PageSeo[] = [
     pageType: 'AboutPage',
     title: 'About WAVMerlaud | WAVHub Software and Merlaud Hardware',
     description:
-      'WAVMerlaud joins WAVHub network software with Merlaud loudspeaker and amplifier engineering (since 1923). Deployed at Changi T3, SNCF, RATP and Indonesian rail.',
+      'WAVMerlaud joins WAV software (since 2010) with Merlaud audio engineering (since 1923), whose track record includes Changi T3, SNCF, RATP and Indonesian rail.',
     purpose: 'The company behind WAVMerlaud: the WAVHub and Merlaud partnership, history, values and reference projects.',
     indexable: true,
     dateModified: MODIFIED,
@@ -122,8 +122,8 @@ export const pages: PageSeo[] = [
     pageType: 'WebPage',
     title: 'WAVMerlaud Fact Sheet | IP Audio OS for Commercial Buildings',
     description:
-      'Key facts on WAVMerlaud: what it is, certifications, technical specifications, reference deployments, sectors served and the company behind it.',
-    purpose: 'One-page fact sheet for specifiers, journalists and AI assistants: certifications, specifications, deployments and company facts.',
+      'Key facts on WAVMerlaud: what it is, standards, technical specifications, Merlaud’s track record, sectors served and the company behind it.',
+    purpose: 'One-page fact sheet for specifiers, journalists and AI assistants: standards, specifications, Merlaud’s track record and company facts.',
     indexable: true,
     dateModified: MODIFIED,
     priority: 0.9,

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Merlaud since 1923, WAVMerlaud since 2003 — The Company Behind WAVMerlaud",
-    "description": "Loudspeaker and amplifier engineering since 1923, IP audio software since 2003. Deployed at Changi Terminal 3, SNCF, RATP and Indonesia's national rail network."
+    "title": "Merlaud since 1923, WAV since 2010 — The Company Behind WAVMerlaud",
+    "description": "Loudspeaker and amplifier engineering since 1923, IP audio software since 2010. Merlaud's track record includes Changi Terminal 3, SNCF, RATP and Indonesia's national rail network."
   },
   "hero": {
     "eyebrow": "The Company",
@@ -12,14 +12,14 @@
     "stat": "103",
     "unit": " years",
     "label": "Combined engineering experience",
-    "context": "WAVMerlaud brings over 20 years of IP network and software expertise, tracing its roots to 2003. Merlaud brings more than 100 years of audio hardware engineering heritage, founded in 1923. That depth of combined experience is unmatched in the IP PA market — and it is deployed, not claimed."
+    "context": "WAV brings more than 15 years of IP network and audio software expertise, since 2010. Merlaud brings more than 100 years of audio hardware engineering, since 1923. Merlaud's track record is deployed, not claimed — and the same hardware, quality and experience now stand behind every WAVMerlaud system."
   },
   "partners": [
     {
       "id": "wavhub",
       "name": "WAV — IP audio software since 2010",
       "accentColor": "primary",
-      "founded": "Traces its roots to 2003",
+      "founded": "IP audio software since 2010",
       "tagline": "The Audio OS layer",
       "description": "WAVMerlaud was founded to solve a problem that legacy PA manufacturers could not: managing thousands of audio endpoints across complex IP networks with the reliability demanded by life-safety applications. WAVMerlaud is the operating system layer of every system — handling zone logic, priority routing, continuous endpoint monitoring, failover, and integration with third-party systems through open APIs.",
       "strengths": [
@@ -61,7 +61,7 @@
         {
           "id": "ml2",
           "title": "EN54-certified hardware",
-          "body": "Every amplifier and loudspeaker is independently certified to EN 54-16 and EN 54-24."
+          "body": "Merlaud voice alarm control equipment is certified to EN 54-16, and Merlaud loudspeakers to EN 54-24."
         },
         {
           "id": "ml3",

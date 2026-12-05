@@ -25,7 +25,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <Website>
       <Helmet>
         <title>WAVMerlaud — Audio OS for Commercial & Industrial Spaces</title>
-        <meta name="description" content="WAVMerlaud is the Audio OS that monitors every speaker endpoint continuously, delivers EN54-16 certified voice alarm, and manages 10 to 10,000+ zones from a single platform." />
+        <meta name="description" content="WAVMerlaud is the Audio OS that monitors every speaker endpoint continuously, delivers EN54-16 voice alarm, and manages 10 to 10,000+ zones from a single platform." />
         {/* RSS feed discovery */}
         <link rel="alternate" type="application/rss+xml" title="WAVMerlaud IP PA Insights" href="/feed.xml" />
         {/* Default robots — pages that need noindex override this */}

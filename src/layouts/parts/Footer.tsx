@@ -47,7 +47,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm leading-relaxed mb-4" style={{ color: 'hsl(var(--muted-foreground))' }}>
-              EN54-16 certified IP public address and voice alarm platform. A WAVHub × Merlaud partnership.
+              IP public address and EN54-16 voice alarm platform. A WAVHub × Merlaud partnership.
             </p>
             {/* Contact details */}
             <address className="not-italic flex flex-col gap-1.5 mb-5 text-xs" style={{ color: 'hsl(var(--muted-foreground))' }}>
