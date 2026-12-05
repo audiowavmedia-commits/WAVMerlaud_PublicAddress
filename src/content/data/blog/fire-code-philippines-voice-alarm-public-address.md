@@ -9,12 +9,14 @@ tags: ['Fire Code of the Philippines', 'RA 9514', 'voice alarm', 'public address
 featuredImage: '/airo-assets/images/pages/home/control-room'
 seoTitle: 'Voice Alarm under the Fire Code of the Philippines (RA 9514) | WAVMerlaud'
 seoDescription: 'What RA 9514 and its 2019 RIRR require for emergency voice communication and public address: high-rise buildings, offices, rail stations and theatres.'
-published: false
+published: true
 ---
 
 **Short answer:** the Fire Code of the Philippines (Republic Act No. 9514) and its 2019 Revised Implementing Rules and Regulations (RIRR) require an emergency voice/alarm communication system in the Fire Command Center of every high-rise building, and name public address systems in several other places, including business occupancies, rail stations and theatre stages. Wherever a fire alarm or communication system is required, it must follow NFPA 72 or the Philippine Electronics Code and Philippine Electrical Code.
 
 This guide summarises the provisions that mention voice or public address systems. It is general information, not a compliance opinion. The Bureau of Fire Protection (BFP) is the enforcing authority, and requirements depend on your occupancy and building. Confirm them with your fire safety practitioner and the City or Municipal Fire Marshal.
+
+Scope: this guide covers the provisions of the 2019 RIRR that name voice or public address systems. Other sections set fire alarm requirements for specific occupancies in different words, and the BFP may have issued later memoranda. Checked against the 2019 RIRR text on 6 December 2026.
 
 ## Where the RIRR mentions voice and public address systems
 
