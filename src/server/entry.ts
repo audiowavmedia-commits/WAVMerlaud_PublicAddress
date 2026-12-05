@@ -75,6 +75,31 @@ function normalizeCommerceApiBaseUrlEnv() {
 
 normalizeCommerceApiBaseUrlEnv();
 
+// IndexNow: tells Bing (and the engines that share its feed) which pages to
+// re-read after each production deploy. The key is also served as a file at
+// /<key>.txt (public/), which is how the engines confirm we own the site.
+const INDEXNOW_KEY = "936d413d006ccfeb5abbfd843870b4aa";
+async function notifyIndexNow(): Promise<void> {
+	if (process.env.RAILWAY_ENVIRONMENT_NAME !== "production") return;
+	const host = "wavmerlaud.com";
+	try {
+		const res = await fetch("https://api.indexnow.org/indexnow", {
+			method: "POST",
+			headers: { "Content-Type": "application/json; charset=utf-8" },
+			body: JSON.stringify({
+				host,
+				key: INDEXNOW_KEY,
+				keyLocation: `https://${host}/${INDEXNOW_KEY}.txt`,
+				urlList: seoRoutes.map((r) => `https://${host}${r.path === "/" ? "/" : r.path}`),
+			}),
+			signal: AbortSignal.timeout(10_000),
+		});
+		console.log("indexnow.notified", { status: res.status, urls: seoRoutes.length });
+	} catch (err) {
+		console.error("indexnow.failed", { error: err instanceof Error ? err.message : String(err) });
+	}
+}
+
 const app = express();
 
 // Honour x-forwarded-* from the load balancer so req.protocol/req.hostname
@@ -82,6 +107,16 @@ const app = express();
 // existing trust-proxy config; direct header reads would let a client spoof
 // the sitemap origin in robots.txt.
 app.set("trust proxy", true);
+
+// One address per page: www.wavmerlaud.com forwards to wavmerlaud.com so
+// search engines never see two copies of the site.
+app.use((req, res, next) => {
+	if (req.hostname === "www.wavmerlaud.com" && req.path !== "/api/health") {
+		res.redirect(301, `https://wavmerlaud.com${req.originalUrl}`);
+		return;
+	}
+	next();
+});
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -681,6 +716,7 @@ if (import.meta.env.PROD) {
 	}
 	const host = process.env.HOST || "0.0.0.0";
 	const server = app.listen(port, host, () => {
+		void notifyIndexNow();
 		console.log(`Server listening on http://${host}:${port}`);
 	});
 	server.on("error", (err: NodeJS.ErrnoException) => {
