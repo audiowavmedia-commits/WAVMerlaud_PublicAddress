@@ -17,6 +17,7 @@ import { loadIndexNowKey } from "./indexnow-key";
 import { isSystemHost } from "./seo-host";
 import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
 import { rssHandler } from "./rss";
+import { crawlerLog } from "./lib/crawler-log";
 
 export interface SsrRenderResult {
 	html: string;
@@ -101,6 +102,7 @@ async function notifyIndexNow(): Promise<void> {
 }
 
 const app = express();
+app.use(crawlerLog);
 
 // Honour x-forwarded-* from the load balancer so req.protocol/req.hostname
 // reflect the public-facing values. Express-maintained parsing respects the
